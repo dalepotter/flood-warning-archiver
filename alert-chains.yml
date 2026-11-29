@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 299
+message_count: 302
 chain_count: 88
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -984,14 +984,15 @@ chains:
   - location: "West Dorset Rivers and Streams"
     alert_id: 134594
     alert_sent: 2026-11-28T15:02:18+00:00
-    status: open
-    latest_id: 134594
-    latest_sent: 2026-11-28T15:02:18+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 134742
+    latest_sent: 2026-11-29T07:59:58+00:00
+    duration: 0d 17h
+    duration_hours: 17
+    issues: []
     messages:
       - {id: 134594, type: Alert, sent: 2026-11-28T15:02:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 134742, type: Cancel, sent: 2026-11-29T07:59:58+00:00, elapsed: 0d 17h, elapsed_hours: 17, level: possible}
   - location: "River Cole, Dorcan Brook and South Marston Brook"
     alert_id: 134596
     alert_sent: 2026-11-28T15:21:07+00:00
@@ -1029,14 +1030,15 @@ chains:
   - location: "River Churnet and River Tean"
     alert_id: 134624
     alert_sent: 2026-11-28T16:17:25+00:00
-    status: open
-    latest_id: 134624
-    latest_sent: 2026-11-28T16:17:25+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 134744
+    latest_sent: 2026-11-29T08:00:06+00:00
+    duration: 0d 16h
+    duration_hours: 16
+    issues: []
     messages:
       - {id: 134624, type: Alert, sent: 2026-11-28T16:17:25+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 134744, type: Cancel, sent: 2026-11-29T08:00:06+00:00, elapsed: 0d 16h, elapsed_hours: 16, level: possible}
   - location: "Rivers Kent and Bela"
     alert_id: 134637
     alert_sent: 2026-11-28T16:51:09+00:00
@@ -1119,14 +1121,15 @@ chains:
   - location: "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream"
     alert_id: 134691
     alert_sent: 2026-11-28T20:09:40+00:00
-    status: open
-    latest_id: 134691
-    latest_sent: 2026-11-28T20:09:40+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 134741
+    latest_sent: 2026-11-29T07:59:10+00:00
+    duration: 0d 12h
+    duration_hours: 12
+    issues: []
     messages:
       - {id: 134691, type: Alert, sent: 2026-11-28T20:09:40+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 134741, type: Cancel, sent: 2026-11-29T07:59:10+00:00, elapsed: 0d 12h, elapsed_hours: 12, level: possible}
   - location: "South Somerset Rivers, Upper Reaches"
     alert_id: 134697
     alert_sent: 2026-11-28T20:35:13+00:00
