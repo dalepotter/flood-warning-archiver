@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 287
-chain_count: 79
+message_count: 299
+chain_count: 88
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -814,10 +814,10 @@ chains:
     alert_id: 134208
     alert_sent: 2026-11-24T10:24:19+00:00
     status: open
-    latest_id: 134530
-    latest_sent: 2026-11-28T09:02:19+00:00
-    duration: 3d 23h
-    duration_hours: 95
+    latest_id: 134714
+    latest_sent: 2026-11-28T20:56:27+00:00
+    duration: 4d 11h
+    duration_hours: 107
     issues: [no_cancel]
     messages:
       - {id: 134208, type: Alert, sent: 2026-11-24T10:24:19+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -830,6 +830,7 @@ chains:
       - {id: 134482, type: Update, sent: 2026-11-27T08:35:52+00:00, elapsed: 2d 22h, elapsed_hours: 70, level: possible}
       - {id: 134526, type: Update, sent: 2026-11-27T20:58:37+00:00, elapsed: 3d 11h, elapsed_hours: 83, level: possible}
       - {id: 134530, type: Update, sent: 2026-11-28T09:02:19+00:00, elapsed: 3d 23h, elapsed_hours: 95, level: possible}
+      - {id: 134714, type: Update, sent: 2026-11-28T20:56:27+00:00, elapsed: 4d 11h, elapsed_hours: 107, level: possible}
   - location: "Hunstanton coast in Norfolk"
     alert_id: 134262
     alert_sent: 2026-11-24T11:08:00+00:00
@@ -1051,13 +1052,14 @@ chains:
     alert_id: 134640
     alert_sent: 2026-11-28T17:14:08+00:00
     status: open
-    latest_id: 134640
-    latest_sent: 2026-11-28T17:14:08+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 134703
+    latest_sent: 2026-11-28T20:43:41+00:00
+    duration: 0d 3h
+    duration_hours: 3
     issues: [no_cancel]
     messages:
       - {id: 134640, type: Alert, sent: 2026-11-28T17:14:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 134703, type: Update, sent: 2026-11-28T20:43:41+00:00, elapsed: 0d 3h, elapsed_hours: 3, level: possible}
   - location: "River Maun in Nottinghamshire"
     alert_id: 134659
     alert_sent: 2026-11-28T18:19:25+00:00
@@ -1072,11 +1074,111 @@ chains:
   - location: "North Sea coast at Bridlington - Harbour Road and Floral Pavilion"
     alert_id: 134660
     alert_sent: 2026-11-28T18:23:29+00:00
+    status: closed
+    latest_id: 134729
+    latest_sent: 2026-11-28T21:59:48+00:00
+    duration: 0d 4h
+    duration_hours: 4
+    issues: [level_change]
+    messages:
+      - {id: 134660, type: Alert, sent: 2026-11-28T18:23:29+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 134729, type: Cancel, sent: 2026-11-28T21:59:48+00:00, elapsed: 0d 4h, elapsed_hours: 4, level: possible}
+  - location: "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton"
+    alert_id: 134673
+    alert_sent: 2026-11-28T18:55:22+00:00
     status: open
-    latest_id: 134660
-    latest_sent: 2026-11-28T18:23:29+00:00
+    latest_id: 134673
+    latest_sent: 2026-11-28T18:55:22+00:00
     duration: 0d 0h
     duration_hours: 0
     issues: [no_cancel]
     messages:
-      - {id: 134660, type: Alert, sent: 2026-11-28T18:23:29+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper Teme"
+    alert_id: 134679
+    alert_sent: 2026-11-28T19:28:00+00:00
+    status: open
+    latest_id: 134679
+    latest_sent: 2026-11-28T19:28:00+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134679, type: Alert, sent: 2026-11-28T19:28:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tern and Perry catchments"
+    alert_id: 134685
+    alert_sent: 2026-11-28T19:35:09+00:00
+    status: open
+    latest_id: 134685
+    latest_sent: 2026-11-28T19:35:09+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134685, type: Alert, sent: 2026-11-28T19:35:09+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream"
+    alert_id: 134691
+    alert_sent: 2026-11-28T20:09:40+00:00
+    status: open
+    latest_id: 134691
+    latest_sent: 2026-11-28T20:09:40+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134691, type: Alert, sent: 2026-11-28T20:09:40+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Somerset Rivers, Upper Reaches"
+    alert_id: 134697
+    alert_sent: 2026-11-28T20:35:13+00:00
+    status: open
+    latest_id: 134697
+    latest_sent: 2026-11-28T20:35:13+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134697, type: Alert, sent: 2026-11-28T20:35:13+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Purbeck Rivers and Streams"
+    alert_id: 134704
+    alert_sent: 2026-11-28T20:46:24+00:00
+    status: open
+    latest_id: 134704
+    latest_sent: 2026-11-28T20:46:24+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134704, type: Alert, sent: 2026-11-28T20:46:24+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper Bristol Avon area"
+    alert_id: 134713
+    alert_sent: 2026-11-28T20:56:01+00:00
+    status: open
+    latest_id: 134713
+    latest_sent: 2026-11-28T20:56:01+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134713, type: Alert, sent: 2026-11-28T20:56:01+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Seven catchment"
+    alert_id: 134723
+    alert_sent: 2026-11-28T21:01:11+00:00
+    status: open
+    latest_id: 134723
+    latest_sent: 2026-11-28T21:01:11+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134723, type: Alert, sent: 2026-11-28T21:01:11+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Severn Vyrnwy confluence"
+    alert_id: 134735
+    alert_sent: 2026-11-28T23:05:17+00:00
+    status: open
+    latest_id: 134735
+    latest_sent: 2026-11-28T23:05:17+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 134735, type: Alert, sent: 2026-11-28T23:05:17+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
