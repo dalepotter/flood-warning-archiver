@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 352
-chain_count: 112
+message_count: 357
+chain_count: 117
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1464,6 +1464,17 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 135042, type: Alert, sent: 2026-11-30T17:00:50+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Purbeck Rivers and Streams"
+    alert_id: 135053
+    alert_sent: 2026-11-30T20:30:24+00:00
+    status: open
+    latest_id: 135053
+    latest_sent: 2026-11-30T20:30:24+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135053, type: Alert, sent: 2026-11-30T20:30:24+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
   - location: "Mid Bristol Avon area"
     alert_id: 135055
     alert_sent: 2026-11-30T18:05:45+00:00
@@ -1475,3 +1486,47 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 135055, type: Alert, sent: 2026-11-30T18:05:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Somerset Rivers, Upper Reaches"
+    alert_id: 135061
+    alert_sent: 2026-11-30T19:09:53+00:00
+    status: open
+    latest_id: 135061
+    latest_sent: 2026-11-30T19:09:53+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135061, type: Alert, sent: 2026-11-30T19:09:53+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "East Somerset Rivers"
+    alert_id: 135067
+    alert_sent: 2026-11-30T19:33:54+00:00
+    status: open
+    latest_id: 135067
+    latest_sent: 2026-11-30T19:33:54+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135067, type: Alert, sent: 2026-11-30T19:33:54+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South East Somerset Rivers, Upper Reaches"
+    alert_id: 135073
+    alert_sent: 2026-11-30T19:45:39+00:00
+    status: open
+    latest_id: 135073
+    latest_sent: 2026-11-30T19:45:39+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135073, type: Alert, sent: 2026-11-30T19:45:39+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "North Somerset area"
+    alert_id: 135079
+    alert_sent: 2026-11-30T19:55:59+00:00
+    status: open
+    latest_id: 135079
+    latest_sent: 2026-11-30T19:55:59+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135079, type: Alert, sent: 2026-11-30T19:55:59+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
