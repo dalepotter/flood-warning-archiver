@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 357
-chain_count: 117
+message_count: 359
+chain_count: 118
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1324,14 +1324,15 @@ chains:
   - location: "River Rothay at Grasmere, White Bridge and Stock Lane"
     alert_id: 134929
     alert_sent: 2026-11-30T16:33:14+00:00
-    status: open
-    latest_id: 134929
-    latest_sent: 2026-11-30T16:33:14+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 135095
+    latest_sent: 2026-11-30T21:39:18+00:00
+    duration: 0d 5h
+    duration_hours: 5
+    issues: [level_change]
     messages:
       - {id: 134929, type: Alert, sent: 2026-11-30T16:33:14+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 135095, type: Cancel, sent: 2026-11-30T21:39:18+00:00, elapsed: 0d 5h, elapsed_hours: 5, level: possible}
   - location: "Keswick Campsite"
     alert_id: 134930
     alert_sent: 2026-11-30T16:30:09+00:00
@@ -1530,3 +1531,14 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 135079, type: Alert, sent: 2026-11-30T19:55:59+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Chertsey Bourne"
+    alert_id: 135089
+    alert_sent: 2026-11-30T21:34:21+00:00
+    status: open
+    latest_id: 135089
+    latest_sent: 2026-11-30T21:34:21+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135089, type: Alert, sent: 2026-11-30T21:34:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}

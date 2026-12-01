@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cap-xml.prd.defra.cloud/v2/messages.atom</id>
     <title>Flood warnings for England</title>
-    <updated>2026-11-30T21:18:38.894Z</updated>
+    <updated>2026-12-01T00:51:14.625Z</updated>
     <generator>Environment Agency CAP XML flood warnings</generator>
     <author>
         <name>Environment Agency</name>
@@ -12,6 +12,18 @@
     <link rel="alternate" href="https://cap-xml.prd.defra.cloud/v2/messages.atom"/>
     <subtitle>Flood warnings for England</subtitle>
     <rights>Copyright, Environment Agency. Licensed under Creative Commons BY 4.0</rights>
+    <entry>
+        <title type="html"><![CDATA[011FWFNC48A]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/135095</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/135095"/>
+        <updated>2026-11-30T21:39:18.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[061WAF29Chertsey]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/135089</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/135089"/>
+        <updated>2026-11-30T21:34:21.000Z</updated>
+    </entry>
     <entry>
         <title type="html"><![CDATA[111WAFPURB]]></title>
         <id>https://cap-xml.prd.defra.cloud/v2/message/135053</id>
@@ -89,12 +101,6 @@
         <id>https://cap-xml.prd.defra.cloud/v2/message/134913</id>
         <link href="https://cap-xml.prd.defra.cloud/v2/message/134913"/>
         <updated>2026-11-30T16:41:27.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[011FWFNC48A]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/134929</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/134929"/>
-        <updated>2026-11-30T16:33:14.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[011FWFNC6KC]]></title>

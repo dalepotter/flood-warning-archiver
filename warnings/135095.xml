@@ -1,0 +1,69 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261130213918.135095</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-11-30T21:39:18+00:00</sent>
+  <status>Actual</status>
+  <msgType>Cancel</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <references>www.gov.uk/environment-agency,2.49.0.1.826.1.20261130163314.134929,2026-11-30T16:33:14+00:00</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Alert: River Rothay at Grasmere, White Bridge and Stock Lane</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Minor</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-11-30T21:39:18+00:00</onset>
+    <expires>2026-12-01T21:39:18+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is possible: River Rothay at Grasmere, White Bridge and Stock Lane</headline>
+    <description><![CDATA[There is no longer a threat of flooding.
+Weather conditions are expected to improve and no further flooding is expected.  
+We will continue to monitor the situation and will issue further alerts or warnings if necessary.  
+Continue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  ]]></description>
+    <instruction><![CDATA[Be prepared 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/011FWFNC48A  
+- get ready to act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood alerts are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-alert 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates
+- call Floodline on 0345 988 1188, using quickdial code 302225]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>1; green; Minor</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is possible - be prepared</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>011FWFNC48A</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[River Rothay at Grasmere, White Bridge and Stock Lane]]></areaDesc>
+      <polygon>54.46454,-3.02252 54.4645,-3.02211 54.46431,-3.02199 54.46408,-3.02198 54.46321,-3.02079 54.46275,-3.01994 54.46269,-3.0192 54.46159,-3.01718 54.46098,-3.01721 54.4594,-3.01711 54.45724,-3.01748 54.45599,-3.01763 54.45523,-3.01769 54.45476,-3.01811 54.4542,-3.01816 54.45386,-3.01728 54.4535,-3.01695 54.45255,-3.01674 54.4521,-3.01672 54.45259,-3.01941 54.45281,-3.02168 54.45321,-3.0228 54.45348,-3.02425 54.45332,-3.02588 54.45385,-3.02776 54.45511,-3.02803 54.45505,-3.02962 54.45313,-3.0293 54.45256,-3.03084 54.45258,-3.03141 54.4543,-3.03125 54.45554,-3.02928 54.45604,-3.02886 54.45641,-3.02833 54.45641,-3.0275 54.45656,-3.02667 54.45668,-3.02561 54.45753,-3.02558 54.45767,-3.02501 54.45764,-3.02432 54.45776,-3.02423 54.45785,-3.02401 54.45797,-3.02388 54.45847,-3.02395 54.45867,-3.02376 54.45878,-3.02356 54.459,-3.02301 54.45916,-3.02345 54.45935,-3.02356 54.45954,-3.02352 54.45985,-3.02311 54.4604,-3.02198 54.46063,-3.02236 54.46084,-3.0221 54.46111,-3.02275 54.46187,-3.02248 54.46252,-3.0224 54.46313,-3.02265 54.46332,-3.02258 54.46341,-3.02297 54.46454,-3.02252</polygon>
+    </area>
+  </info>
+</alert>
