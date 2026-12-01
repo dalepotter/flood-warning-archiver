@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 378
+message_count: 382
 chain_count: 122
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1383,13 +1383,14 @@ chains:
     alert_id: 134972
     alert_sent: 2026-11-30T16:46:30+00:00
     status: open
-    latest_id: 134972
-    latest_sent: 2026-11-30T16:46:30+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 135210
+    latest_sent: 2026-12-01T10:41:41+00:00
+    duration: 0d 18h
+    duration_hours: 18
     issues: [no_cancel]
     messages:
       - {id: 134972, type: Alert, sent: 2026-11-30T16:46:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 135210, type: Update, sent: 2026-12-01T10:41:41+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
   - location: "River Dart area"
     alert_id: 134974
     alert_sent: 2026-11-30T16:11:29+00:00
@@ -1416,13 +1417,14 @@ chains:
     alert_id: 134979
     alert_sent: 2026-11-30T16:47:06+00:00
     status: open
-    latest_id: 134979
-    latest_sent: 2026-11-30T16:47:06+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 135208
+    latest_sent: 2026-12-01T10:42:14+00:00
+    duration: 0d 18h
+    duration_hours: 18
     issues: [no_cancel]
     messages:
       - {id: 134979, type: Alert, sent: 2026-11-30T16:47:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 135208, type: Update, sent: 2026-12-01T10:42:14+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
   - location: "River Teign area"
     alert_id: 134980
     alert_sent: 2026-11-30T16:12:26+00:00
@@ -1461,13 +1463,14 @@ chains:
     alert_id: 135025
     alert_sent: 2026-11-30T16:47:31+00:00
     status: open
-    latest_id: 135025
-    latest_sent: 2026-11-30T16:47:31+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 135203
+    latest_sent: 2026-12-01T10:43:23+00:00
+    duration: 0d 18h
+    duration_hours: 18
     issues: [no_cancel]
     messages:
       - {id: 135025, type: Alert, sent: 2026-11-30T16:47:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 135203, type: Update, sent: 2026-12-01T10:43:23+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
   - location: "West Dorset Rivers and Streams"
     alert_id: 135041
     alert_sent: 2026-11-30T17:03:35+00:00
@@ -1483,13 +1486,14 @@ chains:
     alert_id: 135042
     alert_sent: 2026-11-30T17:00:50+00:00
     status: open
-    latest_id: 135042
-    latest_sent: 2026-11-30T17:00:50+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 135201
+    latest_sent: 2026-12-01T10:42:55+00:00
+    duration: 0d 18h
+    duration_hours: 18
     issues: [no_cancel]
     messages:
       - {id: 135042, type: Alert, sent: 2026-11-30T17:00:50+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 135201, type: Update, sent: 2026-12-01T10:42:55+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
   - location: "Purbeck Rivers and Streams"
     alert_id: 135053
     alert_sent: 2026-11-30T20:30:24+00:00
