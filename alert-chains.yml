@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 414
-chain_count: 124
+message_count: 420
+chain_count: 127
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1103,10 +1103,10 @@ chains:
     alert_id: 134673
     alert_sent: 2026-11-28T18:55:22+00:00
     status: open
-    latest_id: 135286
-    latest_sent: 2026-12-01T16:50:22+00:00
-    duration: 2d 22h
-    duration_hours: 70
+    latest_id: 135373
+    latest_sent: 2026-12-02T08:03:29+00:00
+    duration: 3d 13h
+    duration_hours: 85
     issues: [no_cancel]
     messages:
       - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1116,6 +1116,7 @@ chains:
       - {id: 135015, type: Update, sent: 2026-11-30T16:42:07+00:00, elapsed: 1d 22h, elapsed_hours: 46, level: possible}
       - {id: 135121, type: Update, sent: 2026-12-01T07:51:02+00:00, elapsed: 2d 13h, elapsed_hours: 61, level: possible}
       - {id: 135286, type: Update, sent: 2026-12-01T16:50:22+00:00, elapsed: 2d 22h, elapsed_hours: 70, level: possible}
+      - {id: 135373, type: Update, sent: 2026-12-02T08:03:29+00:00, elapsed: 3d 13h, elapsed_hours: 85, level: possible}
   - location: "Upper Teme"
     alert_id: 134679
     alert_sent: 2026-11-28T19:28:00+00:00
@@ -1456,14 +1457,15 @@ chains:
     alert_id: 135003
     alert_sent: 2026-11-30T16:20:04+00:00
     status: open
-    latest_id: 135194
-    latest_sent: 2026-12-01T09:56:01+00:00
-    duration: 0d 18h
-    duration_hours: 18
+    latest_id: 135377
+    latest_sent: 2026-12-02T08:19:24+00:00
+    duration: 1d 16h
+    duration_hours: 40
     issues: [no_cancel]
     messages:
       - {id: 135003, type: Alert, sent: 2026-11-30T16:20:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135194, type: Update, sent: 2026-12-01T09:56:01+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
+      - {id: 135377, type: Update, sent: 2026-12-02T08:19:24+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
   - location: "River Harbourne at Crowdy Mill, Beenleigh, Bow and Tuckenhay"
     alert_id: 135004
     alert_sent: 2026-12-01T04:28:24+00:00
@@ -1590,14 +1592,15 @@ chains:
     alert_id: 135089
     alert_sent: 2026-11-30T21:34:21+00:00
     status: open
-    latest_id: 135275
-    latest_sent: 2026-12-01T14:53:02+00:00
-    duration: 0d 17h
-    duration_hours: 17
+    latest_id: 135381
+    latest_sent: 2026-12-02T08:27:40+00:00
+    duration: 1d 11h
+    duration_hours: 35
     issues: [no_cancel]
     messages:
       - {id: 135089, type: Alert, sent: 2026-11-30T21:34:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135275, type: Update, sent: 2026-12-01T14:53:02+00:00, elapsed: 0d 17h, elapsed_hours: 17, level: possible}
+      - {id: 135381, type: Update, sent: 2026-12-02T08:27:40+00:00, elapsed: 1d 11h, elapsed_hours: 35, level: possible}
   - location: "River Avon from Didworthy to Aveton Gifford"
     alert_id: 135103
     alert_sent: 2026-12-01T02:50:43+00:00
@@ -1657,3 +1660,36 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 135348, type: Alert, sent: 2026-12-01T21:35:41+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Middle Stour and tributaries"
+    alert_id: 135354
+    alert_sent: 2026-12-02T07:00:15+00:00
+    status: open
+    latest_id: 135354
+    latest_sent: 2026-12-02T07:00:15+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135354, type: Alert, sent: 2026-12-02T07:00:15+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Lower Frome and tributaries"
+    alert_id: 135356
+    alert_sent: 2026-12-02T07:00:15+00:00
+    status: open
+    latest_id: 135356
+    latest_sent: 2026-12-02T07:00:15+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135356, type: Alert, sent: 2026-12-02T07:00:15+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Barnstaple, Braunton, Ilfracombe and Combe Martin area"
+    alert_id: 135366
+    alert_sent: 2026-12-02T07:42:47+00:00
+    status: open
+    latest_id: 135366
+    latest_sent: 2026-12-02T07:42:47+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 135366, type: Alert, sent: 2026-12-02T07:42:47+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
