@@ -1,0 +1,66 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261202093703.135459</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-02T09:37:03+00:00</sent>
+  <status>Actual</status>
+  <msgType>Update</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <references>www.gov.uk/environment-agency,2.49.0.1.826.1.20261130163009.134930,2026-11-30T16:30:09+00:00 www.gov.uk/environment-agency,2.49.0.1.826.1.20261201090048.135137,2026-12-01T09:00:48+00:00 www.gov.uk/environment-agency,2.49.0.1.826.1.20261201170629.135279,2026-12-01T17:06:29+00:00</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Warning: Keswick Campsite</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Severe</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-02T09:37:03+00:00</onset>
+    <expires>2026-12-12T09:37:03+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is expected: Keswick Campsite</headline>
+    <description><![CDATA[Following heavy rain over the last 4 days, river and lake levels remain above flood warning thresholds. No further rain is expected in the next few days. Locations most affected will be Keswick Campsite flooding from the lake and the River Greta. We continue to closely monitor the situation . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 05:00 PM today, Wednesday 2 December 2026, or as the situation changes.]]></description>
+    <instruction><![CDATA[Act now 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/011FWFNC6KC  
+- act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood warnings are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-warning 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates 
+- call Floodline on 0345 988 1188, using quickdial code 302056]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>3; orange; Severe</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is expected - act now</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>011FWFNC6KC</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[Keswick Campsite]]></areaDesc>
+      <polygon>54.59844,-3.1536 54.59838,-3.15425 54.60037,-3.15544 54.60037,-3.15483 54.60041,-3.15401 54.60059,-3.1534 54.60096,-3.15307 54.60182,-3.15317 54.60191,-3.15241 54.60216,-3.14799 54.60106,-3.14648 54.60107,-3.14657 54.60079,-3.14885 54.60072,-3.14893 54.60013,-3.14879 54.60005,-3.14889 54.59977,-3.14916 54.59987,-3.14935 54.59993,-3.14965 54.59999,-3.14981 54.59993,-3.15027 54.5999,-3.15036 54.5996,-3.15068 54.59944,-3.15089 54.59901,-3.15162 54.59886,-3.15169 54.59878,-3.15177 54.59865,-3.15195 54.5986,-3.15249 54.59859,-3.15302 54.59855,-3.15328 54.59844,-3.1536</polygon>
+    </area>
+  </info>
+</alert>
