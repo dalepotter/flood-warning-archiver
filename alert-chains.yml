@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 531
+message_count: 546
 chain_count: 139
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1108,10 +1108,10 @@ chains:
     alert_id: 134673
     alert_sent: 2026-11-28T18:55:22+00:00
     status: open
-    latest_id: 135923
-    latest_sent: 2026-12-03T16:48:15+00:00
-    duration: 4d 22h
-    duration_hours: 118
+    latest_id: 135970
+    latest_sent: 2026-12-04T08:34:53+00:00
+    duration: 5d 14h
+    duration_hours: 134
     issues: [no_cancel]
     messages:
       - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1125,6 +1125,7 @@ chains:
       - {id: 135662, type: Update, sent: 2026-12-02T16:59:20+00:00, elapsed: 3d 22h, elapsed_hours: 94, level: possible}
       - {id: 135694, type: Update, sent: 2026-12-03T08:15:36+00:00, elapsed: 4d 13h, elapsed_hours: 109, level: possible}
       - {id: 135923, type: Update, sent: 2026-12-03T16:48:15+00:00, elapsed: 4d 22h, elapsed_hours: 118, level: possible}
+      - {id: 135970, type: Update, sent: 2026-12-04T08:34:53+00:00, elapsed: 5d 14h, elapsed_hours: 134, level: possible}
   - location: "Upper Teme"
     alert_id: 134679
     alert_sent: 2026-11-28T19:28:00+00:00
@@ -1190,10 +1191,10 @@ chains:
     alert_id: 134713
     alert_sent: 2026-11-28T20:56:01+00:00
     status: open
-    latest_id: 135736
-    latest_sent: 2026-12-03T09:23:16+00:00
-    duration: 4d 12h
-    duration_hours: 108
+    latest_id: 135974
+    latest_sent: 2026-12-04T09:07:29+00:00
+    duration: 5d 12h
+    duration_hours: 132
     issues: [no_cancel]
     messages:
       - {id: 134713, type: Alert, sent: 2026-11-28T20:56:01+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1202,6 +1203,7 @@ chains:
       - {id: 135138, type: Update, sent: 2026-12-01T08:47:53+00:00, elapsed: 2d 12h, elapsed_hours: 60, level: possible}
       - {id: 135471, type: Update, sent: 2026-12-02T09:52:17+00:00, elapsed: 3d 13h, elapsed_hours: 85, level: possible}
       - {id: 135736, type: Update, sent: 2026-12-03T09:23:16+00:00, elapsed: 4d 12h, elapsed_hours: 108, level: possible}
+      - {id: 135974, type: Update, sent: 2026-12-04T09:07:29+00:00, elapsed: 5d 12h, elapsed_hours: 132, level: possible}
   - location: "River Seven catchment"
     alert_id: 134723
     alert_sent: 2026-11-28T21:01:11+00:00
@@ -1242,10 +1244,10 @@ chains:
     alert_id: 134899
     alert_sent: 2026-11-30T10:27:41+00:00
     status: open
-    latest_id: 135932
-    latest_sent: 2026-12-03T16:54:10+00:00
-    duration: 3d 6h
-    duration_hours: 78
+    latest_id: 136007
+    latest_sent: 2026-12-04T09:39:04+00:00
+    duration: 3d 23h
+    duration_hours: 95
     issues: [no_cancel]
     messages:
       - {id: 134899, type: Alert, sent: 2026-11-30T10:27:41+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1255,6 +1257,7 @@ chains:
       - {id: 135647, type: Update, sent: 2026-12-02T16:43:46+00:00, elapsed: 2d 6h, elapsed_hours: 54, level: possible}
       - {id: 135794, type: Update, sent: 2026-12-03T10:03:54+00:00, elapsed: 3d 0h, elapsed_hours: 72, level: possible}
       - {id: 135932, type: Update, sent: 2026-12-03T16:54:10+00:00, elapsed: 3d 6h, elapsed_hours: 78, level: possible}
+      - {id: 136007, type: Update, sent: 2026-12-04T09:39:04+00:00, elapsed: 3d 23h, elapsed_hours: 95, level: possible}
   - location: "Upper River Lune"
     alert_id: 134905
     alert_sent: 2026-11-30T13:00:48+00:00
@@ -1299,10 +1302,10 @@ chains:
     alert_id: 134917
     alert_sent: 2026-11-30T14:12:38+00:00
     status: open
-    latest_id: 135930
-    latest_sent: 2026-12-03T16:55:10+00:00
-    duration: 3d 3h
-    duration_hours: 75
+    latest_id: 136000
+    latest_sent: 2026-12-04T09:40:03+00:00
+    duration: 3d 19h
+    duration_hours: 91
     issues: [no_cancel]
     messages:
       - {id: 134917, type: Alert, sent: 2026-11-30T14:12:38+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1314,6 +1317,7 @@ chains:
       - {id: 135628, type: Update, sent: 2026-12-02T16:38:42+00:00, elapsed: 2d 2h, elapsed_hours: 50, level: possible}
       - {id: 135788, type: Update, sent: 2026-12-03T10:06:45+00:00, elapsed: 2d 20h, elapsed_hours: 68, level: possible}
       - {id: 135930, type: Update, sent: 2026-12-03T16:55:10+00:00, elapsed: 3d 3h, elapsed_hours: 75, level: possible}
+      - {id: 136000, type: Update, sent: 2026-12-04T09:40:03+00:00, elapsed: 3d 19h, elapsed_hours: 91, level: possible}
   - location: "Rivers Cocker, Marron and Derwent"
     alert_id: 134919
     alert_sent: 2026-11-30T14:46:20+00:00
@@ -1389,12 +1393,12 @@ chains:
   - location: "Keswick Campsite"
     alert_id: 134930
     alert_sent: 2026-11-30T16:30:09+00:00
-    status: open
-    latest_id: 135925
-    latest_sent: 2026-12-03T16:56:04+00:00
-    duration: 3d 0h
-    duration_hours: 72
-    issues: [no_cancel]
+    status: closed
+    latest_id: 135995
+    latest_sent: 2026-12-04T09:34:52+00:00
+    duration: 3d 17h
+    duration_hours: 89
+    issues: [level_change]
     messages:
       - {id: 134930, type: Alert, sent: 2026-11-30T16:30:09+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
       - {id: 135137, type: Update, sent: 2026-12-01T09:00:48+00:00, elapsed: 0d 17h, elapsed_hours: 17, level: expected}
@@ -1403,6 +1407,7 @@ chains:
       - {id: 135623, type: Update, sent: 2026-12-02T16:35:52+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: expected}
       - {id: 135773, type: Update, sent: 2026-12-03T10:09:40+00:00, elapsed: 2d 18h, elapsed_hours: 66, level: expected}
       - {id: 135925, type: Update, sent: 2026-12-03T16:56:04+00:00, elapsed: 3d 0h, elapsed_hours: 72, level: expected}
+      - {id: 135995, type: Cancel, sent: 2026-12-04T09:34:52+00:00, elapsed: 3d 17h, elapsed_hours: 89, level: possible}
   - location: "River Axe area"
     alert_id: 134969
     alert_sent: 2026-11-30T16:10:38+00:00
@@ -1420,32 +1425,35 @@ chains:
   - location: "South Devon Rivers"
     alert_id: 134970
     alert_sent: 2026-11-30T16:10:32+00:00
-    status: open
-    latest_id: 135898
-    latest_sent: 2026-12-03T16:17:29+00:00
-    duration: 3d 0h
-    duration_hours: 72
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136008
+    latest_sent: 2026-12-04T09:38:38+00:00
+    duration: 3d 17h
+    duration_hours: 89
+    issues: []
     messages:
       - {id: 134970, type: Alert, sent: 2026-11-30T16:10:32+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135200, type: Update, sent: 2026-12-01T10:57:06+00:00, elapsed: 0d 19h, elapsed_hours: 19, level: possible}
       - {id: 135495, type: Update, sent: 2026-12-02T10:13:26+00:00, elapsed: 1d 18h, elapsed_hours: 42, level: possible}
       - {id: 135810, type: Update, sent: 2026-12-03T10:02:48+00:00, elapsed: 2d 18h, elapsed_hours: 66, level: possible}
       - {id: 135898, type: Update, sent: 2026-12-03T16:17:29+00:00, elapsed: 3d 0h, elapsed_hours: 72, level: possible}
+      - {id: 136008, type: Cancel, sent: 2026-12-04T09:38:38+00:00, elapsed: 3d 17h, elapsed_hours: 89, level: possible}
   - location: "West Cornwall Rivers"
     alert_id: 134972
     alert_sent: 2026-11-30T16:46:30+00:00
     status: open
-    latest_id: 135752
-    latest_sent: 2026-12-03T09:35:47+00:00
-    duration: 2d 17h
-    duration_hours: 65
-    issues: [no_cancel]
+    latest_id: 136022
+    latest_sent: 2026-12-04T09:40:32+00:00
+    duration: 3d 17h
+    duration_hours: 89
+    issues: [update_after_cancel, no_cancel]
     messages:
       - {id: 134972, type: Alert, sent: 2026-11-30T16:46:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135210, type: Update, sent: 2026-12-01T10:41:41+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
       - {id: 135513, type: Update, sent: 2026-12-02T10:22:25+00:00, elapsed: 1d 18h, elapsed_hours: 42, level: possible}
       - {id: 135752, type: Update, sent: 2026-12-03T09:35:47+00:00, elapsed: 2d 17h, elapsed_hours: 65, level: possible}
+      - {id: 135994, type: Cancel, sent: 2026-12-04T09:31:41+00:00, elapsed: 3d 17h, elapsed_hours: 89, level: possible}
+      - {id: 136022, type: Update, sent: 2026-12-04T09:40:32+00:00, elapsed: 3d 17h, elapsed_hours: 89, level: possible}
   - location: "River Dart area"
     alert_id: 134974
     alert_sent: 2026-11-30T16:11:29+00:00
@@ -1477,17 +1485,18 @@ chains:
   - location: "Upper River Tamar"
     alert_id: 134979
     alert_sent: 2026-11-30T16:47:06+00:00
-    status: open
-    latest_id: 135758
-    latest_sent: 2026-12-03T09:35:14+00:00
-    duration: 2d 17h
-    duration_hours: 65
-    issues: [no_cancel]
+    status: closed
+    latest_id: 135966
+    latest_sent: 2026-12-04T09:20:55+00:00
+    duration: 3d 17h
+    duration_hours: 89
+    issues: []
     messages:
       - {id: 134979, type: Alert, sent: 2026-11-30T16:47:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135208, type: Update, sent: 2026-12-01T10:42:14+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
       - {id: 135519, type: Update, sent: 2026-12-02T10:23:00+00:00, elapsed: 1d 18h, elapsed_hours: 42, level: possible}
       - {id: 135758, type: Update, sent: 2026-12-03T09:35:14+00:00, elapsed: 2d 17h, elapsed_hours: 65, level: possible}
+      - {id: 135966, type: Cancel, sent: 2026-12-04T09:20:55+00:00, elapsed: 3d 17h, elapsed_hours: 89, level: possible}
   - location: "River Teign area"
     alert_id: 134980
     alert_sent: 2026-11-30T16:12:26+00:00
@@ -1575,32 +1584,34 @@ chains:
   - location: "Purbeck Rivers and Streams"
     alert_id: 135053
     alert_sent: 2026-11-30T20:30:24+00:00
-    status: open
-    latest_id: 135957
-    latest_sent: 2026-12-03T17:09:43+00:00
-    duration: 2d 21h
-    duration_hours: 69
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136034
+    latest_sent: 2026-12-04T10:30:52+00:00
+    duration: 3d 14h
+    duration_hours: 86
+    issues: []
     messages:
       - {id: 135053, type: Alert, sent: 2026-11-30T20:30:24+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135224, type: Update, sent: 2026-12-01T10:53:58+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
       - {id: 135280, type: Update, sent: 2026-12-01T16:43:06+00:00, elapsed: 0d 20h, elapsed_hours: 20, level: possible}
       - {id: 135629, type: Update, sent: 2026-12-02T16:42:51+00:00, elapsed: 1d 20h, elapsed_hours: 44, level: possible}
       - {id: 135957, type: Update, sent: 2026-12-03T17:09:43+00:00, elapsed: 2d 21h, elapsed_hours: 69, level: possible}
+      - {id: 136034, type: Cancel, sent: 2026-12-04T10:30:52+00:00, elapsed: 3d 14h, elapsed_hours: 86, level: possible}
   - location: "Mid Bristol Avon area"
     alert_id: 135055
     alert_sent: 2026-11-30T18:05:45+00:00
     status: open
-    latest_id: 135740
-    latest_sent: 2026-12-03T09:27:10+00:00
-    duration: 2d 15h
-    duration_hours: 63
+    latest_id: 135978
+    latest_sent: 2026-12-04T09:09:30+00:00
+    duration: 3d 15h
+    duration_hours: 87
     issues: [no_cancel]
     messages:
       - {id: 135055, type: Alert, sent: 2026-11-30T18:05:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135125, type: Update, sent: 2026-12-01T08:35:09+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
       - {id: 135486, type: Update, sent: 2026-12-02T09:59:08+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
       - {id: 135740, type: Update, sent: 2026-12-03T09:27:10+00:00, elapsed: 2d 15h, elapsed_hours: 63, level: possible}
+      - {id: 135978, type: Update, sent: 2026-12-04T09:09:30+00:00, elapsed: 3d 15h, elapsed_hours: 87, level: possible}
   - location: "South Somerset Rivers, Upper Reaches"
     alert_id: 135061
     alert_sent: 2026-11-30T19:09:53+00:00
@@ -1663,10 +1674,10 @@ chains:
     alert_id: 135089
     alert_sent: 2026-11-30T21:34:21+00:00
     status: open
-    latest_id: 135961
-    latest_sent: 2026-12-03T17:27:20+00:00
-    duration: 2d 20h
-    duration_hours: 68
+    latest_id: 135990
+    latest_sent: 2026-12-04T09:27:51+00:00
+    duration: 3d 12h
+    duration_hours: 84
     issues: [no_cancel]
     messages:
       - {id: 135089, type: Alert, sent: 2026-11-30T21:34:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1675,6 +1686,7 @@ chains:
       - {id: 135668, type: Update, sent: 2026-12-02T17:35:17+00:00, elapsed: 1d 20h, elapsed_hours: 44, level: possible}
       - {id: 135704, type: Update, sent: 2026-12-03T09:04:23+00:00, elapsed: 2d 12h, elapsed_hours: 60, level: possible}
       - {id: 135961, type: Update, sent: 2026-12-03T17:27:20+00:00, elapsed: 2d 20h, elapsed_hours: 68, level: possible}
+      - {id: 135990, type: Update, sent: 2026-12-04T09:27:51+00:00, elapsed: 3d 12h, elapsed_hours: 84, level: possible}
   - location: "River Avon from Didworthy to Aveton Gifford"
     alert_id: 135103
     alert_sent: 2026-12-01T02:50:43+00:00
@@ -1691,16 +1703,17 @@ chains:
   - location: "River Cober"
     alert_id: 135114
     alert_sent: 2026-12-01T07:21:05+00:00
-    status: open
-    latest_id: 135760
-    latest_sent: 2026-12-03T09:37:53+00:00
-    duration: 2d 2h
-    duration_hours: 50
-    issues: [no_cancel]
+    status: closed
+    latest_id: 135968
+    latest_sent: 2026-12-04T09:20:34+00:00
+    duration: 3d 2h
+    duration_hours: 74
+    issues: []
     messages:
       - {id: 135114, type: Alert, sent: 2026-12-01T07:21:05+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135520, type: Update, sent: 2026-12-02T10:24:41+00:00, elapsed: 1d 3h, elapsed_hours: 27, level: possible}
       - {id: 135760, type: Update, sent: 2026-12-03T09:37:53+00:00, elapsed: 2d 2h, elapsed_hours: 50, level: possible}
+      - {id: 135968, type: Cancel, sent: 2026-12-04T09:20:34+00:00, elapsed: 3d 2h, elapsed_hours: 74, level: possible}
   - location: "Rivers Esk and Irthing"
     alert_id: 135140
     alert_sent: 2026-12-01T09:01:35+00:00
@@ -1767,17 +1780,18 @@ chains:
   - location: "Barnstaple, Braunton, Ilfracombe and Combe Martin area"
     alert_id: 135366
     alert_sent: 2026-12-02T07:42:47+00:00
-    status: open
-    latest_id: 135900
-    latest_sent: 2026-12-03T16:17:31+00:00
-    duration: 1d 9h
-    duration_hours: 33
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136006
+    latest_sent: 2026-12-04T09:39:03+00:00
+    duration: 2d 2h
+    duration_hours: 50
+    issues: []
     messages:
       - {id: 135366, type: Alert, sent: 2026-12-02T07:42:47+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135594, type: Update, sent: 2026-12-02T14:56:52+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
       - {id: 135859, type: Update, sent: 2026-12-03T11:52:43+00:00, elapsed: 1d 4h, elapsed_hours: 28, level: possible}
       - {id: 135900, type: Update, sent: 2026-12-03T16:17:31+00:00, elapsed: 1d 9h, elapsed_hours: 33, level: possible}
+      - {id: 136006, type: Cancel, sent: 2026-12-04T09:39:03+00:00, elapsed: 2d 2h, elapsed_hours: 50, level: possible}
   - location: "Western Rother"
     alert_id: 135535
     alert_sent: 2026-12-02T11:28:17+00:00
@@ -1903,15 +1917,16 @@ chains:
   - location: "Upper Stour and tributaries"
     alert_id: 135679
     alert_sent: 2026-12-02T18:53:20+00:00
-    status: open
-    latest_id: 135929
-    latest_sent: 2026-12-03T16:57:10+00:00
-    duration: 0d 22h
-    duration_hours: 22
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136028
+    latest_sent: 2026-12-04T10:28:52+00:00
+    duration: 1d 16h
+    duration_hours: 40
+    issues: []
     messages:
       - {id: 135679, type: Alert, sent: 2026-12-02T18:53:20+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135929, type: Update, sent: 2026-12-03T16:57:10+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 136028, type: Cancel, sent: 2026-12-04T10:28:52+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
   - location: "Ravensbourne area in the London Boroughs of Lewisham, Bromley, Greenwich and Croydon"
     alert_id: 135686
     alert_sent: 2026-12-02T19:28:01+00:00
