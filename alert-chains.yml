@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 563
+message_count: 564
 chain_count: 139
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1685,10 +1685,10 @@ chains:
     alert_id: 135089
     alert_sent: 2026-11-30T21:34:21+00:00
     status: open
-    latest_id: 136094
-    latest_sent: 2026-12-05T09:34:42+00:00
-    duration: 4d 12h
-    duration_hours: 108
+    latest_id: 136116
+    latest_sent: 2026-12-05T18:35:08+00:00
+    duration: 4d 21h
+    duration_hours: 117
     issues: [no_cancel]
     messages:
       - {id: 135089, type: Alert, sent: 2026-11-30T21:34:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1700,6 +1700,7 @@ chains:
       - {id: 135990, type: Update, sent: 2026-12-04T09:27:51+00:00, elapsed: 3d 12h, elapsed_hours: 84, level: possible}
       - {id: 136068, type: Update, sent: 2026-12-04T17:33:13+00:00, elapsed: 3d 20h, elapsed_hours: 92, level: possible}
       - {id: 136094, type: Update, sent: 2026-12-05T09:34:42+00:00, elapsed: 4d 12h, elapsed_hours: 108, level: possible}
+      - {id: 136116, type: Update, sent: 2026-12-05T18:35:08+00:00, elapsed: 4d 21h, elapsed_hours: 117, level: possible}
   - location: "River Avon from Didworthy to Aveton Gifford"
     alert_id: 135103
     alert_sent: 2026-12-01T02:50:43+00:00
