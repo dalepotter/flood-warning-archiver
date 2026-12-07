@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 573
+message_count: 576
 chain_count: 139
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1108,10 +1108,10 @@ chains:
     alert_id: 134673
     alert_sent: 2026-11-28T18:55:22+00:00
     status: open
-    latest_id: 136156
-    latest_sent: 2026-12-06T17:09:45+00:00
-    duration: 7d 22h
-    duration_hours: 190
+    latest_id: 136174
+    latest_sent: 2026-12-07T16:30:07+00:00
+    duration: 8d 22h
+    duration_hours: 214
     issues: [no_cancel]
     messages:
       - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1131,6 +1131,8 @@ chains:
       - {id: 136112, type: Update, sent: 2026-12-05T17:05:31+00:00, elapsed: 6d 22h, elapsed_hours: 166, level: possible}
       - {id: 136126, type: Update, sent: 2026-12-06T08:49:11+00:00, elapsed: 7d 14h, elapsed_hours: 182, level: possible}
       - {id: 136156, type: Update, sent: 2026-12-06T17:09:45+00:00, elapsed: 7d 22h, elapsed_hours: 190, level: possible}
+      - {id: 136164, type: Update, sent: 2026-12-07T08:40:28+00:00, elapsed: 8d 14h, elapsed_hours: 206, level: possible}
+      - {id: 136174, type: Update, sent: 2026-12-07T16:30:07+00:00, elapsed: 8d 22h, elapsed_hours: 214, level: possible}
   - location: "Upper Teme"
     alert_id: 134679
     alert_sent: 2026-11-28T19:28:00+00:00
@@ -1691,12 +1693,12 @@ chains:
   - location: "Chertsey Bourne"
     alert_id: 135089
     alert_sent: 2026-11-30T21:34:21+00:00
-    status: open
-    latest_id: 136160
-    latest_sent: 2026-12-06T17:43:46+00:00
-    duration: 5d 20h
-    duration_hours: 140
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136168
+    latest_sent: 2026-12-07T09:12:08+00:00
+    duration: 6d 12h
+    duration_hours: 156
+    issues: []
     messages:
       - {id: 135089, type: Alert, sent: 2026-11-30T21:34:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135275, type: Update, sent: 2026-12-01T14:53:02+00:00, elapsed: 0d 17h, elapsed_hours: 17, level: possible}
@@ -1710,6 +1712,7 @@ chains:
       - {id: 136116, type: Update, sent: 2026-12-05T18:35:08+00:00, elapsed: 4d 21h, elapsed_hours: 117, level: possible}
       - {id: 136136, type: Update, sent: 2026-12-06T09:29:16+00:00, elapsed: 5d 12h, elapsed_hours: 132, level: possible}
       - {id: 136160, type: Update, sent: 2026-12-06T17:43:46+00:00, elapsed: 5d 20h, elapsed_hours: 140, level: possible}
+      - {id: 136168, type: Cancel, sent: 2026-12-07T09:12:08+00:00, elapsed: 6d 12h, elapsed_hours: 156, level: possible}
   - location: "River Avon from Didworthy to Aveton Gifford"
     alert_id: 135103
     alert_sent: 2026-12-01T02:50:43+00:00
