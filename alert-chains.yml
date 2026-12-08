@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 576
+message_count: 578
 chain_count: 139
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1108,10 +1108,10 @@ chains:
     alert_id: 134673
     alert_sent: 2026-11-28T18:55:22+00:00
     status: open
-    latest_id: 136174
-    latest_sent: 2026-12-07T16:30:07+00:00
-    duration: 8d 22h
-    duration_hours: 214
+    latest_id: 136193
+    latest_sent: 2026-12-08T17:04:11+00:00
+    duration: 9d 22h
+    duration_hours: 238
     issues: [no_cancel]
     messages:
       - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -1133,6 +1133,8 @@ chains:
       - {id: 136156, type: Update, sent: 2026-12-06T17:09:45+00:00, elapsed: 7d 22h, elapsed_hours: 190, level: possible}
       - {id: 136164, type: Update, sent: 2026-12-07T08:40:28+00:00, elapsed: 8d 14h, elapsed_hours: 206, level: possible}
       - {id: 136174, type: Update, sent: 2026-12-07T16:30:07+00:00, elapsed: 8d 22h, elapsed_hours: 214, level: possible}
+      - {id: 136178, type: Update, sent: 2026-12-08T08:46:11+00:00, elapsed: 9d 14h, elapsed_hours: 230, level: possible}
+      - {id: 136193, type: Update, sent: 2026-12-08T17:04:11+00:00, elapsed: 9d 22h, elapsed_hours: 238, level: possible}
   - location: "Upper Teme"
     alert_id: 134679
     alert_sent: 2026-11-28T19:28:00+00:00
