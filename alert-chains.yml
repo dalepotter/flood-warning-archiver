@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 578
+message_count: 580
 chain_count: 139
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1107,12 +1107,12 @@ chains:
   - location: "Clanfield Brook for Clanfield Village and the Shill Brook for Bampton"
     alert_id: 134673
     alert_sent: 2026-11-28T18:55:22+00:00
-    status: open
-    latest_id: 136193
-    latest_sent: 2026-12-08T17:04:11+00:00
-    duration: 9d 22h
-    duration_hours: 238
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136217
+    latest_sent: 2026-12-09T15:45:06+00:00
+    duration: 10d 21h
+    duration_hours: 261
+    issues: []
     messages:
       - {id: 134673, type: Alert, sent: 2026-11-28T18:55:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 134781, type: Update, sent: 2026-11-29T08:59:53+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
@@ -1135,6 +1135,8 @@ chains:
       - {id: 136174, type: Update, sent: 2026-12-07T16:30:07+00:00, elapsed: 8d 22h, elapsed_hours: 214, level: possible}
       - {id: 136178, type: Update, sent: 2026-12-08T08:46:11+00:00, elapsed: 9d 14h, elapsed_hours: 230, level: possible}
       - {id: 136193, type: Update, sent: 2026-12-08T17:04:11+00:00, elapsed: 9d 22h, elapsed_hours: 238, level: possible}
+      - {id: 136205, type: Update, sent: 2026-12-09T08:52:03+00:00, elapsed: 10d 14h, elapsed_hours: 254, level: possible}
+      - {id: 136217, type: Cancel, sent: 2026-12-09T15:45:06+00:00, elapsed: 10d 21h, elapsed_hours: 261, level: possible}
   - location: "Upper Teme"
     alert_id: 134679
     alert_sent: 2026-11-28T19:28:00+00:00
