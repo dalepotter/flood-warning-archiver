@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 580
-chain_count: 139
+message_count: 581
+chain_count: 140
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1973,3 +1973,14 @@ chains:
     messages:
       - {id: 135686, type: Alert, sent: 2026-12-02T19:28:01+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 135715, type: Cancel, sent: 2026-12-03T09:10:54+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
+  - location: "Hunstanton coast in Norfolk"
+    alert_id: 136223
+    alert_sent: 2026-12-10T11:59:39+00:00
+    status: open
+    latest_id: 136223
+    latest_sent: 2026-12-10T11:59:39+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136223, type: Alert, sent: 2026-12-10T11:59:39+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
