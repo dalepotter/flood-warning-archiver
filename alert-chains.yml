@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 581
-chain_count: 140
+message_count: 585
+chain_count: 144
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1984,3 +1984,47 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 136223, type: Alert, sent: 2026-12-10T11:59:39+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The tidal Rivers Bure, Ant and Thurne"
+    alert_id: 136229
+    alert_sent: 2026-12-10T13:31:26+00:00
+    status: open
+    latest_id: 136229
+    latest_sent: 2026-12-10T13:31:26+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136229, type: Alert, sent: 2026-12-10T13:31:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The tidal River Yare from Thorpe St Andrew to Breydon Water"
+    alert_id: 136235
+    alert_sent: 2026-12-10T13:43:03+00:00
+    status: open
+    latest_id: 136235
+    latest_sent: 2026-12-10T13:43:03+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136235, type: Alert, sent: 2026-12-10T13:43:03+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The tidal River Waveney from Ellingham to Breydon Water"
+    alert_id: 136241
+    alert_sent: 2026-12-10T13:50:36+00:00
+    status: open
+    latest_id: 136241
+    latest_sent: 2026-12-10T13:50:36+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136241, type: Alert, sent: 2026-12-10T13:50:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal Thames riverside from Putney Bridge to Teddington Weir"
+    alert_id: 136248
+    alert_sent: 2026-12-10T17:40:13+00:00
+    status: open
+    latest_id: 136248
+    latest_sent: 2026-12-10T17:40:13+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136248, type: Alert, sent: 2026-12-10T17:40:13+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
