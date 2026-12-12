@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 598
+message_count: 600
 chain_count: 148
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -1976,15 +1976,16 @@ chains:
   - location: "Hunstanton coast in Norfolk"
     alert_id: 136223
     alert_sent: 2026-12-10T11:59:39+00:00
-    status: open
-    latest_id: 136280
-    latest_sent: 2026-12-11T10:26:10+00:00
-    duration: 0d 22h
-    duration_hours: 22
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136326
+    latest_sent: 2026-12-11T21:45:55+00:00
+    duration: 1d 10h
+    duration_hours: 34
+    issues: []
     messages:
       - {id: 136223, type: Alert, sent: 2026-12-10T11:59:39+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136280, type: Update, sent: 2026-12-11T10:26:10+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 136326, type: Cancel, sent: 2026-12-11T21:45:55+00:00, elapsed: 1d 10h, elapsed_hours: 34, level: possible}
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 136229
     alert_sent: 2026-12-10T13:31:26+00:00
@@ -2074,10 +2075,11 @@ chains:
     alert_id: 136278
     alert_sent: 2026-12-11T11:57:55+00:00
     status: open
-    latest_id: 136278
-    latest_sent: 2026-12-11T11:57:55+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 136332
+    latest_sent: 2026-12-12T09:08:25+00:00
+    duration: 0d 21h
+    duration_hours: 21
     issues: [no_cancel]
     messages:
       - {id: 136278, type: Alert, sent: 2026-12-11T11:57:55+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136332, type: Update, sent: 2026-12-12T09:08:25+00:00, elapsed: 0d 21h, elapsed_hours: 21, level: possible}
