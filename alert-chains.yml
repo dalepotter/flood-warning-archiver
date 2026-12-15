@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 608
-chain_count: 149
+message_count: 611
+chain_count: 150
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -1993,16 +1993,17 @@ chains:
     alert_id: 136229
     alert_sent: 2026-12-10T13:31:26+00:00
     status: open
-    latest_id: 136372
-    latest_sent: 2026-12-13T12:15:28+00:00
-    duration: 2d 23h
-    duration_hours: 71
+    latest_id: 136405
+    latest_sent: 2026-12-14T10:15:57+00:00
+    duration: 3d 21h
+    duration_hours: 93
     issues: [update_after_cancel, no_cancel]
     messages:
       - {id: 136229, type: Alert, sent: 2026-12-10T13:31:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136294, type: Update, sent: 2026-12-11T11:19:22+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
       - {id: 136360, type: Cancel, sent: 2026-12-12T12:19:13+00:00, elapsed: 1d 23h, elapsed_hours: 47, level: possible}
       - {id: 136372, type: Update, sent: 2026-12-13T12:15:28+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
+      - {id: 136405, type: Update, sent: 2026-12-14T10:15:57+00:00, elapsed: 3d 21h, elapsed_hours: 93, level: possible}
   - location: "The tidal River Yare from Thorpe St Andrew to Breydon Water"
     alert_id: 136235
     alert_sent: 2026-12-10T13:43:03+00:00
@@ -2093,11 +2094,23 @@ chains:
   - location: "The tidal River Waveney from Ellingham to Breydon Water"
     alert_id: 136378
     alert_sent: 2026-12-13T12:20:03+00:00
-    status: open
-    latest_id: 136378
-    latest_sent: 2026-12-13T12:20:03+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136398
+    latest_sent: 2026-12-14T10:09:04+00:00
+    duration: 0d 22h
+    duration_hours: 22
+    issues: []
     messages:
       - {id: 136378, type: Alert, sent: 2026-12-13T12:20:03+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136398, type: Cancel, sent: 2026-12-14T10:09:04+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+  - location: "Tyne and Wear coast"
+    alert_id: 136411
+    alert_sent: 2026-12-14T17:48:37+00:00
+    status: closed
+    latest_id: 136411
+    latest_sent: 2026-12-14T17:48:37+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [root_not_alert]
+    messages:
+      - {id: 136411, type: Cancel, sent: 2026-12-14T17:48:37+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
