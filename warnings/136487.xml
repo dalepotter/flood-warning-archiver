@@ -1,0 +1,67 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261217145431.136487</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-17T14:54:31+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Alert: National Test Flood Alert Area</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Minor</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-17T14:54:31+00:00</onset>
+    <expires>2026-12-19T14:54:31+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is possible: National Test Flood Alert Area</headline>
+    <description><![CDATA[An automated flood alert has been issued for this area. This is because tidal conditions are forecast to reach a level at which flooding of low-lying land is possible. Environment Agency staff are monitoring the situation. 
+
+You should monitor local weather and tidal conditions. Avoid beaches, promenades, coastal footpaths and roads as large waves and sea spray could be dangerous. Act on your flood plan if you have one. ]]></description>
+    <instruction><![CDATA[Be prepared 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/999WATNATTest1  
+- get ready to act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood alerts are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-alert 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates
+- call Floodline on 0345 988 1188, using quickdial code 900002]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>1; green; Minor</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is possible - be prepared</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>999WATNATTest1</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[National Test Flood Alert Area]]></areaDesc>
+      <polygon>52.04767,1.47865 52.04772,1.47865 52.04772,1.47873 52.04767,1.47872 52.04767,1.47865</polygon>
+    </area>
+  </info>
+</alert>

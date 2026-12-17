@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 619
-chain_count: 153
+message_count: 624
+chain_count: 156
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2118,15 +2118,16 @@ chains:
   - location: "Severn Vyrnwy confluence"
     alert_id: 136424
     alert_sent: 2026-12-15T16:06:21+00:00
-    status: open
-    latest_id: 136441
-    latest_sent: 2026-12-16T12:42:41+00:00
-    duration: 0d 21h
-    duration_hours: 21
-    issues: [no_cancel]
+    status: closed
+    latest_id: 136475
+    latest_sent: 2026-12-17T10:58:12+00:00
+    duration: 1d 19h
+    duration_hours: 43
+    issues: []
     messages:
       - {id: 136424, type: Alert, sent: 2026-12-15T16:06:21+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136441, type: Update, sent: 2026-12-16T12:42:41+00:00, elapsed: 0d 21h, elapsed_hours: 21, level: possible}
+      - {id: 136475, type: Cancel, sent: 2026-12-17T10:58:12+00:00, elapsed: 1d 19h, elapsed_hours: 43, level: possible}
   - location: "Upper River Derwent, Stonethwaite Beck and Derwent Water"
     alert_id: 136430
     alert_sent: 2026-12-16T08:47:00+00:00
@@ -2152,3 +2153,37 @@ chains:
     messages:
       - {id: 136455, type: Alert, sent: 2026-12-16T18:11:23+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136465, type: Cancel, sent: 2026-12-17T08:35:20+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
+  - location: "South Devon coast from Start Point to Dawlish Warren"
+    alert_id: 136483
+    alert_sent: 2026-12-17T15:53:34+00:00
+    status: open
+    latest_id: 136483
+    latest_sent: 2026-12-17T15:53:34+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136483, type: Alert, sent: 2026-12-17T15:53:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "National Test Flood Alert Area"
+    alert_id: 136487
+    alert_sent: 2026-12-17T14:54:31+00:00
+    status: closed
+    latest_id: 136501
+    latest_sent: 2026-12-17T16:03:48+00:00
+    duration: 0d 1h
+    duration_hours: 1
+    issues: []
+    messages:
+      - {id: 136487, type: Alert, sent: 2026-12-17T14:54:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136501, type: Cancel, sent: 2026-12-17T16:03:48+00:00, elapsed: 0d 1h, elapsed_hours: 1, level: possible}
+  - location: "Rivers Duddon, Crake and Mill Beck"
+    alert_id: 136500
+    alert_sent: 2026-12-17T16:11:32+00:00
+    status: open
+    latest_id: 136500
+    latest_sent: 2026-12-17T16:11:32+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136500, type: Alert, sent: 2026-12-17T16:11:32+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
