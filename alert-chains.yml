@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 624
-chain_count: 156
+message_count: 627
+chain_count: 159
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2187,3 +2187,36 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 136500, type: Alert, sent: 2026-12-17T16:11:32+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "North Sea coast at Bridlington"
+    alert_id: 136510
+    alert_sent: 2026-12-17T17:23:34+00:00
+    status: open
+    latest_id: 136510
+    latest_sent: 2026-12-17T17:23:34+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136510, type: Alert, sent: 2026-12-17T17:23:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper Bristol Avon area"
+    alert_id: 136516
+    alert_sent: 2026-12-17T18:04:51+00:00
+    status: open
+    latest_id: 136516
+    latest_sent: 2026-12-17T18:04:51+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136516, type: Alert, sent: 2026-12-17T18:04:51+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Mid Bristol Avon area"
+    alert_id: 136522
+    alert_sent: 2026-12-17T18:13:38+00:00
+    status: open
+    latest_id: 136522
+    latest_sent: 2026-12-17T18:13:38+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136522, type: Alert, sent: 2026-12-17T18:13:38+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
