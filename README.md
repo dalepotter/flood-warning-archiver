@@ -128,12 +128,12 @@ Issue tags:
 | Tag | Meaning |
 | --- | --- |
 | `no_cancel` | The latest message is not a `Cancel`, so the chain is `open`. |
-| `update_after_cancel` | An `Update` follows a `Cancel` in the same chain: EA reopened the chain rather than issuing a new `Alert`. |
-| `duplicate_cancel` | Two consecutive `Cancel` messages. |
+| `update_after_cancel` | A message other than `Cancel` follows a `Cancel` in the same chain: i.e. EA reopened the chain rather than starting a new one. |
+| `duplicate_cancel` | At least two consecutive `Cancel` messages. |
 | `level_change` | `level` differs between messages in the chain, for example a flood warning downgraded to an alert. |
 | `location_change` | The `headline` location differs between messages. `location` then shows the alphabetically first one. |
 | `reference_mismatch` | A message's `references` is not exactly the IDs of the earlier messages in its chain, in order. |
-| `root_not_alert` | The chain's first message is not an `Alert`, for example because the `Alert` was never archived. |
+| `root_not_alert` | The chain's first message is not an `Alert`. This could be because the `Alert` was never archived. |
 | `invalid_sent` | At least one message's `sent` is `null`, so some elapsed times or the duration are `null`. |
 
 Tags always appear in this order: `root_not_alert`, `reference_mismatch`, `invalid_sent`,
