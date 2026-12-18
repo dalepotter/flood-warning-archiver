@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 662
+message_count: 663
 chain_count: 183
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -2194,15 +2194,16 @@ chains:
   - location: "North Sea coast at Bridlington"
     alert_id: 136510
     alert_sent: 2026-12-17T17:23:34+00:00
-    status: closed
-    latest_id: 136555
-    latest_sent: 2026-12-18T08:47:52+00:00
-    duration: 0d 15h
-    duration_hours: 15
-    issues: []
+    status: open
+    latest_id: 136741
+    latest_sent: 2026-12-18T19:20:05+00:00
+    duration: 1d 2h
+    duration_hours: 26
+    issues: [update_after_cancel, no_cancel]
     messages:
       - {id: 136510, type: Alert, sent: 2026-12-17T17:23:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136555, type: Cancel, sent: 2026-12-18T08:47:52+00:00, elapsed: 0d 15h, elapsed_hours: 15, level: possible}
+      - {id: 136741, type: Update, sent: 2026-12-18T19:20:05+00:00, elapsed: 1d 2h, elapsed_hours: 26, level: possible}
   - location: "Upper Bristol Avon area"
     alert_id: 136516
     alert_sent: 2026-12-17T18:04:51+00:00
