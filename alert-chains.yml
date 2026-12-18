@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 638
-chain_count: 164
+message_count: 662
+chain_count: 183
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2132,16 +2132,17 @@ chains:
     alert_id: 136430
     alert_sent: 2026-12-16T08:47:00+00:00
     status: open
-    latest_id: 136571
-    latest_sent: 2026-12-18T10:14:17+00:00
-    duration: 2d 1h
-    duration_hours: 49
+    latest_id: 136628
+    latest_sent: 2026-12-18T15:43:06+00:00
+    duration: 2d 7h
+    duration_hours: 55
     issues: [no_cancel]
     messages:
       - {id: 136430, type: Alert, sent: 2026-12-16T08:47:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136461, type: Update, sent: 2026-12-16T18:20:27+00:00, elapsed: 0d 10h, elapsed_hours: 10, level: possible}
       - {id: 136471, type: Update, sent: 2026-12-17T09:36:33+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: possible}
       - {id: 136571, type: Update, sent: 2026-12-18T10:14:17+00:00, elapsed: 2d 1h, elapsed_hours: 49, level: possible}
+      - {id: 136628, type: Update, sent: 2026-12-18T15:43:06+00:00, elapsed: 2d 7h, elapsed_hours: 55, level: possible}
   - location: "Upper River Colne and Radlett Brook"
     alert_id: 136455
     alert_sent: 2026-12-16T18:11:23+00:00
@@ -2158,13 +2159,14 @@ chains:
     alert_id: 136483
     alert_sent: 2026-12-17T15:53:34+00:00
     status: open
-    latest_id: 136483
-    latest_sent: 2026-12-17T15:53:34+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 136606
+    latest_sent: 2026-12-18T14:07:12+00:00
+    duration: 0d 22h
+    duration_hours: 22
     issues: [no_cancel]
     messages:
       - {id: 136483, type: Alert, sent: 2026-12-17T15:53:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136606, type: Update, sent: 2026-12-18T14:07:12+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
   - location: "National Test Flood Alert Area"
     alert_id: 136487
     alert_sent: 2026-12-17T14:54:31+00:00
@@ -2229,36 +2231,39 @@ chains:
     alert_id: 136530
     alert_sent: 2026-12-18T07:34:23+00:00
     status: open
-    latest_id: 136530
-    latest_sent: 2026-12-18T07:34:23+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 136589
+    latest_sent: 2026-12-18T16:06:31+00:00
+    duration: 0d 9h
+    duration_hours: 9
     issues: [no_cancel]
     messages:
       - {id: 136530, type: Alert, sent: 2026-12-18T07:34:23+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136589, type: Update, sent: 2026-12-18T16:06:31+00:00, elapsed: 0d 9h, elapsed_hours: 9, level: possible}
   - location: "Upper Teme"
     alert_id: 136531
     alert_sent: 2026-12-18T07:25:30+00:00
     status: open
-    latest_id: 136540
-    latest_sent: 2026-12-18T07:33:33+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 136626
+    latest_sent: 2026-12-18T15:48:01+00:00
+    duration: 0d 8h
+    duration_hours: 8
     issues: [no_cancel]
     messages:
       - {id: 136531, type: Alert, sent: 2026-12-18T07:25:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136540, type: Update, sent: 2026-12-18T07:33:33+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136626, type: Update, sent: 2026-12-18T15:48:01+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "Middle River Tamar"
     alert_id: 136534
     alert_sent: 2026-12-18T07:35:46+00:00
     status: open
-    latest_id: 136534
-    latest_sent: 2026-12-18T07:35:46+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 136620
+    latest_sent: 2026-12-18T15:59:34+00:00
+    duration: 0d 8h
+    duration_hours: 8
     issues: [no_cancel]
     messages:
       - {id: 136534, type: Alert, sent: 2026-12-18T07:35:46+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 136620, type: Update, sent: 2026-12-18T15:59:34+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "Tern and Perry catchments"
     alert_id: 136561
     alert_sent: 2026-12-18T09:18:28+00:00
@@ -2270,6 +2275,61 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 136561, type: Alert, sent: 2026-12-18T09:18:28+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "West Cornwall Rivers"
+    alert_id: 136587
+    alert_sent: 2026-12-18T16:12:11+00:00
+    status: open
+    latest_id: 136587
+    latest_sent: 2026-12-18T16:12:11+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136587, type: Alert, sent: 2026-12-18T16:12:11+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Helford and Fal Rivers"
+    alert_id: 136592
+    alert_sent: 2026-12-18T16:20:28+00:00
+    status: open
+    latest_id: 136592
+    latest_sent: 2026-12-18T16:20:28+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136592, type: Alert, sent: 2026-12-18T16:20:28+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "North Cornwall Rivers"
+    alert_id: 136594
+    alert_sent: 2026-12-18T16:22:03+00:00
+    status: open
+    latest_id: 136594
+    latest_sent: 2026-12-18T16:22:03+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136594, type: Alert, sent: 2026-12-18T16:22:03+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "St Austell and Par Rivers"
+    alert_id: 136596
+    alert_sent: 2026-12-18T16:25:30+00:00
+    status: open
+    latest_id: 136596
+    latest_sent: 2026-12-18T16:25:30+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136596, type: Alert, sent: 2026-12-18T16:25:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Fowey"
+    alert_id: 136598
+    alert_sent: 2026-12-18T16:31:18+00:00
+    status: open
+    latest_id: 136598
+    latest_sent: 2026-12-18T16:31:18+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136598, type: Alert, sent: 2026-12-18T16:31:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
   - location: "Christchurch Harbour"
     alert_id: 136599
     alert_sent: 2026-12-18T12:59:58+00:00
@@ -2281,3 +2341,157 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 136599, type: Alert, sent: 2026-12-18T12:59:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Lynher"
+    alert_id: 136609
+    alert_sent: 2026-12-18T16:13:52+00:00
+    status: open
+    latest_id: 136609
+    latest_sent: 2026-12-18T16:13:52+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136609, type: Alert, sent: 2026-12-18T16:13:52+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Lower River Tamar"
+    alert_id: 136611
+    alert_sent: 2026-12-18T16:17:52+00:00
+    status: open
+    latest_id: 136611
+    latest_sent: 2026-12-18T16:17:52+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136611, type: Alert, sent: 2026-12-18T16:17:52+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Monnow and tributaries in England"
+    alert_id: 136646
+    alert_sent: 2026-12-18T16:31:01+00:00
+    status: open
+    latest_id: 136646
+    latest_sent: 2026-12-18T16:31:01+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136646, type: Alert, sent: 2026-12-18T16:31:01+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Rivers Clyst and Culm and their tributaries"
+    alert_id: 136647
+    alert_sent: 2026-12-18T16:37:31+00:00
+    status: open
+    latest_id: 136647
+    latest_sent: 2026-12-18T16:37:31+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136647, type: Alert, sent: 2026-12-18T16:37:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Devon Rivers"
+    alert_id: 136653
+    alert_sent: 2026-12-18T16:41:58+00:00
+    status: open
+    latest_id: 136653
+    latest_sent: 2026-12-18T16:41:58+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136653, type: Alert, sent: 2026-12-18T16:41:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Exmoor Rivers"
+    alert_id: 136663
+    alert_sent: 2026-12-18T16:38:13+00:00
+    status: open
+    latest_id: 136663
+    latest_sent: 2026-12-18T16:38:13+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136663, type: Alert, sent: 2026-12-18T16:38:13+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper Torridge area"
+    alert_id: 136667
+    alert_sent: 2026-12-18T16:38:45+00:00
+    status: open
+    latest_id: 136667
+    latest_sent: 2026-12-18T16:38:45+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136667, type: Alert, sent: 2026-12-18T16:38:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Lower Torridge area"
+    alert_id: 136673
+    alert_sent: 2026-12-18T16:39:24+00:00
+    status: open
+    latest_id: 136673
+    latest_sent: 2026-12-18T16:39:24+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136673, type: Alert, sent: 2026-12-18T16:39:24+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Teign area"
+    alert_id: 136674
+    alert_sent: 2026-12-18T16:41:29+00:00
+    status: open
+    latest_id: 136674
+    latest_sent: 2026-12-18T16:41:29+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136674, type: Alert, sent: 2026-12-18T16:41:29+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Dart area"
+    alert_id: 136685
+    alert_sent: 2026-12-18T16:41:01+00:00
+    status: open
+    latest_id: 136685
+    latest_sent: 2026-12-18T16:41:01+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136685, type: Alert, sent: 2026-12-18T16:41:01+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Rivers Otter and Sid, and Exmouth area"
+    alert_id: 136687
+    alert_sent: 2026-12-18T16:40:34+00:00
+    status: open
+    latest_id: 136687
+    latest_sent: 2026-12-18T16:40:34+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136687, type: Alert, sent: 2026-12-18T16:40:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Axe area"
+    alert_id: 136689
+    alert_sent: 2026-12-18T16:39:57+00:00
+    status: open
+    latest_id: 136689
+    latest_sent: 2026-12-18T16:39:57+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136689, type: Alert, sent: 2026-12-18T16:39:57+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Somerset Rivers, Upper Reaches"
+    alert_id: 136724
+    alert_sent: 2026-12-18T17:07:11+00:00
+    status: open
+    latest_id: 136724
+    latest_sent: 2026-12-18T17:07:11+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136724, type: Alert, sent: 2026-12-18T17:07:11+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Uck"
+    alert_id: 136734
+    alert_sent: 2026-12-18T18:18:22+00:00
+    status: open
+    latest_id: 136734
+    latest_sent: 2026-12-18T18:18:22+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136734, type: Alert, sent: 2026-12-18T18:18:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
