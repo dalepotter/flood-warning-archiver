@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cap-xml.prd.defra.cloud/v2/messages.atom</id>
     <title>Flood warnings for England</title>
-    <updated>2026-12-19T14:03:08.581Z</updated>
+    <updated>2026-12-19T18:19:30.725Z</updated>
     <generator>Environment Agency CAP XML flood warnings</generator>
     <author>
         <name>Environment Agency</name>
@@ -12,6 +12,54 @@
     <link rel="alternate" href="https://cap-xml.prd.defra.cloud/v2/messages.atom"/>
     <subtitle>Flood warnings for England</subtitle>
     <rights>Copyright, Environment Agency. Licensed under Creative Commons BY 4.0</rights>
+    <entry>
+        <title type="html"><![CDATA[111WAFFROL]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136953</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136953"/>
+        <updated>2026-12-19T17:57:04.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[112WAFTSSR]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136967</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136967"/>
+        <updated>2026-12-19T17:13:49.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[112WAFTSES]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136961</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136961"/>
+        <updated>2026-12-19T17:01:36.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[122WAC954]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136955</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136955"/>
+        <updated>2026-12-19T16:46:37.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[111WAFFROU]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136947</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136947"/>
+        <updated>2026-12-19T16:14:14.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[111WAFWDRS]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136941</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136941"/>
+        <updated>2026-12-19T16:11:08.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[064WAF321]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136929</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136929"/>
+        <updated>2026-12-19T15:36:46.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[122WAF980]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/136930</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/136930"/>
+        <updated>2026-12-19T14:43:05.000Z</updated>
+    </entry>
     <entry>
         <title type="html"><![CDATA[113WABTW15]]></title>
         <id>https://cap-xml.prd.defra.cloud/v2/message/136923</id>
@@ -175,12 +223,6 @@
         <updated>2026-12-19T09:51:49.000Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[112WAFTSSR]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/136781</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/136781"/>
-        <updated>2026-12-19T09:49:01.000Z</updated>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[112WAFTUBA]]></title>
         <id>https://cap-xml.prd.defra.cloud/v2/message/136774</id>
         <link href="https://cap-xml.prd.defra.cloud/v2/message/136774"/>
@@ -203,11 +245,5 @@
         <id>https://cap-xml.prd.defra.cloud/v2/message/136753</id>
         <link href="https://cap-xml.prd.defra.cloud/v2/message/136753"/>
         <updated>2026-12-19T07:01:18.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[122WAC954]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/136741</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/136741"/>
-        <updated>2026-12-18T19:20:05.000Z</updated>
     </entry>
 </feed>
