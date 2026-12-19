@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 704
-chain_count: 193
+message_count: 713
+chain_count: 201
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2586,13 +2586,14 @@ chains:
     alert_id: 136930
     alert_sent: 2026-12-19T14:43:05+00:00
     status: open
-    latest_id: 136930
-    latest_sent: 2026-12-19T14:43:05+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137020
+    latest_sent: 2026-12-19T20:40:15+00:00
+    duration: 0d 6h
+    duration_hours: 6
     issues: [no_cancel]
     messages:
       - {id: 136930, type: Alert, sent: 2026-12-19T14:43:05+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137020, type: Update, sent: 2026-12-19T20:40:15+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
   - location: "West Dorset Rivers and Streams"
     alert_id: 136941
     alert_sent: 2026-12-19T16:11:08+00:00
@@ -2637,3 +2638,91 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 136961, type: Alert, sent: 2026-12-19T17:01:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Chertsey Bourne"
+    alert_id: 136975
+    alert_sent: 2026-12-19T18:42:35+00:00
+    status: open
+    latest_id: 136975
+    latest_sent: 2026-12-19T18:42:35+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136975, type: Alert, sent: 2026-12-19T18:42:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Adur East Branch"
+    alert_id: 136981
+    alert_sent: 2026-12-19T18:51:34+00:00
+    status: open
+    latest_id: 136981
+    latest_sent: 2026-12-19T18:51:34+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136981, type: Alert, sent: 2026-12-19T18:51:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Mole and its tributaries from Kinnersley Manor to South Hersham"
+    alert_id: 136987
+    alert_sent: 2026-12-19T19:41:24+00:00
+    status: open
+    latest_id: 136987
+    latest_sent: 2026-12-19T19:41:24+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136987, type: Alert, sent: 2026-12-19T19:41:24+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Western Rother"
+    alert_id: 136989
+    alert_sent: 2026-12-19T19:31:35+00:00
+    status: open
+    latest_id: 136989
+    latest_sent: 2026-12-19T19:31:35+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136989, type: Alert, sent: 2026-12-19T19:31:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream"
+    alert_id: 136990
+    alert_sent: 2026-12-19T19:41:04+00:00
+    status: open
+    latest_id: 136990
+    latest_sent: 2026-12-19T19:41:04+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136990, type: Alert, sent: 2026-12-19T19:41:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper Ouse"
+    alert_id: 136997
+    alert_sent: 2026-12-19T19:37:47+00:00
+    status: open
+    latest_id: 136997
+    latest_sent: 2026-12-19T19:37:47+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 136997, type: Alert, sent: 2026-12-19T19:37:47+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "River Rother and its tributaries from Turks Bridge to the Royal Military Canal"
+    alert_id: 137019
+    alert_sent: 2026-12-19T20:49:11+00:00
+    status: open
+    latest_id: 137019
+    latest_sent: 2026-12-19T20:49:11+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137019, type: Alert, sent: 2026-12-19T20:49:11+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper River Stour"
+    alert_id: 137025
+    alert_sent: 2026-12-19T20:56:50+00:00
+    status: open
+    latest_id: 137025
+    latest_sent: 2026-12-19T20:56:50+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137025, type: Alert, sent: 2026-12-19T20:56:50+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
