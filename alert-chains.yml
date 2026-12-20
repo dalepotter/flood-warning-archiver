@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 765
-chain_count: 210
+message_count: 766
+chain_count: 211
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2868,3 +2868,14 @@ chains:
     messages:
       - {id: 137135, type: Alert, sent: 2026-12-20T09:01:28+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137273, type: Update, sent: 2026-12-20T16:50:06+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
+  - location: "Lower River Medway"
+    alert_id: 137308
+    alert_sent: 2026-12-20T20:48:13+00:00
+    status: open
+    latest_id: 137308
+    latest_sent: 2026-12-20T20:48:13+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137308, type: Alert, sent: 2026-12-20T20:48:13+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
