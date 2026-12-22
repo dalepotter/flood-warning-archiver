@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 809
+message_count: 813
 chain_count: 212
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -2131,12 +2131,12 @@ chains:
   - location: "Upper River Derwent, Stonethwaite Beck and Derwent Water"
     alert_id: 136430
     alert_sent: 2026-12-16T08:47:00+00:00
-    status: open
-    latest_id: 137340
-    latest_sent: 2026-12-21T08:28:40+00:00
-    duration: 5d 0h
-    duration_hours: 120
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137505
+    latest_sent: 2026-12-22T07:50:50+00:00
+    duration: 5d 23h
+    duration_hours: 143
+    issues: []
     messages:
       - {id: 136430, type: Alert, sent: 2026-12-16T08:47:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 136461, type: Update, sent: 2026-12-16T18:20:27+00:00, elapsed: 0d 10h, elapsed_hours: 10, level: possible}
@@ -2146,6 +2146,7 @@ chains:
       - {id: 136772, type: Update, sent: 2026-12-19T10:06:53+00:00, elapsed: 3d 1h, elapsed_hours: 73, level: possible}
       - {id: 137141, type: Update, sent: 2026-12-20T08:57:10+00:00, elapsed: 4d 0h, elapsed_hours: 96, level: possible}
       - {id: 137340, type: Update, sent: 2026-12-21T08:28:40+00:00, elapsed: 5d 0h, elapsed_hours: 120, level: possible}
+      - {id: 137505, type: Cancel, sent: 2026-12-22T07:50:50+00:00, elapsed: 5d 23h, elapsed_hours: 143, level: possible}
   - location: "Upper River Colne and Radlett Brook"
     alert_id: 136455
     alert_sent: 2026-12-16T18:11:23+00:00
@@ -2564,16 +2565,17 @@ chains:
   - location: "Middle Stour and tributaries"
     alert_id: 136753
     alert_sent: 2026-12-19T07:01:18+00:00
-    status: open
-    latest_id: 137438
-    latest_sent: 2026-12-21T12:23:36+00:00
-    duration: 2d 5h
-    duration_hours: 53
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137526
+    latest_sent: 2026-12-22T08:41:34+00:00
+    duration: 3d 2h
+    duration_hours: 74
+    issues: []
     messages:
       - {id: 136753, type: Alert, sent: 2026-12-19T07:01:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137235, type: Update, sent: 2026-12-20T12:18:24+00:00, elapsed: 1d 5h, elapsed_hours: 29, level: possible}
       - {id: 137438, type: Update, sent: 2026-12-21T12:23:36+00:00, elapsed: 2d 5h, elapsed_hours: 53, level: possible}
+      - {id: 137526, type: Cancel, sent: 2026-12-22T08:41:34+00:00, elapsed: 3d 2h, elapsed_hours: 74, level: possible}
   - location: "River Lugg south of Leominster"
     alert_id: 136759
     alert_sent: 2026-12-19T07:57:16+00:00
@@ -2679,10 +2681,10 @@ chains:
     alert_id: 136975
     alert_sent: 2026-12-19T18:42:35+00:00
     status: open
-    latest_id: 137460
-    latest_sent: 2026-12-21T17:09:03+00:00
-    duration: 1d 22h
-    duration_hours: 46
+    latest_id: 137516
+    latest_sent: 2026-12-22T08:32:02+00:00
+    duration: 2d 14h
+    duration_hours: 62
     issues: [no_cancel]
     messages:
       - {id: 136975, type: Alert, sent: 2026-12-19T18:42:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -2691,6 +2693,7 @@ chains:
       - {id: 137316, type: Update, sent: 2026-12-21T07:52:54+00:00, elapsed: 1d 13h, elapsed_hours: 37, level: possible}
       - {id: 137396, type: Update, sent: 2026-12-21T10:46:56+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
       - {id: 137460, type: Update, sent: 2026-12-21T17:09:03+00:00, elapsed: 1d 22h, elapsed_hours: 46, level: possible}
+      - {id: 137516, type: Update, sent: 2026-12-22T08:32:02+00:00, elapsed: 2d 14h, elapsed_hours: 62, level: possible}
   - location: "River Adur East Branch"
     alert_id: 136981
     alert_sent: 2026-12-19T18:51:34+00:00
@@ -2869,18 +2872,19 @@ chains:
   - location: "River Blackwater and The Cove Brook"
     alert_id: 137080
     alert_sent: 2026-12-20T08:20:05+00:00
-    status: open
-    latest_id: 137470
-    latest_sent: 2026-12-21T17:13:35+00:00
-    duration: 1d 9h
-    duration_hours: 33
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137520
+    latest_sent: 2026-12-22T08:35:59+00:00
+    duration: 2d 0h
+    duration_hours: 48
+    issues: []
     messages:
       - {id: 137080, type: Alert, sent: 2026-12-20T08:20:05+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137304, type: Update, sent: 2026-12-20T17:56:50+00:00, elapsed: 0d 10h, elapsed_hours: 10, level: possible}
       - {id: 137324, type: Update, sent: 2026-12-21T08:07:57+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
       - {id: 137404, type: Update, sent: 2026-12-21T10:50:19+00:00, elapsed: 1d 3h, elapsed_hours: 27, level: possible}
       - {id: 137470, type: Update, sent: 2026-12-21T17:13:35+00:00, elapsed: 1d 9h, elapsed_hours: 33, level: possible}
+      - {id: 137520, type: Cancel, sent: 2026-12-22T08:35:59+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
   - location: "Bury Brook in Cambridgeshire"
     alert_id: 137127
     alert_sent: 2026-12-20T09:01:32+00:00
