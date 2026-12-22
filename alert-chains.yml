@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 832
+message_count: 833
 chain_count: 212
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -2690,10 +2690,10 @@ chains:
     alert_id: 136975
     alert_sent: 2026-12-19T18:42:35+00:00
     status: open
-    latest_id: 137516
-    latest_sent: 2026-12-22T08:32:02+00:00
-    duration: 2d 14h
-    duration_hours: 62
+    latest_id: 137648
+    latest_sent: 2026-12-22T18:09:05+00:00
+    duration: 2d 23h
+    duration_hours: 71
     issues: [no_cancel]
     messages:
       - {id: 136975, type: Alert, sent: 2026-12-19T18:42:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -2703,6 +2703,7 @@ chains:
       - {id: 137396, type: Update, sent: 2026-12-21T10:46:56+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
       - {id: 137460, type: Update, sent: 2026-12-21T17:09:03+00:00, elapsed: 1d 22h, elapsed_hours: 46, level: possible}
       - {id: 137516, type: Update, sent: 2026-12-22T08:32:02+00:00, elapsed: 2d 14h, elapsed_hours: 62, level: possible}
+      - {id: 137648, type: Update, sent: 2026-12-22T18:09:05+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "River Adur East Branch"
     alert_id: 136981
     alert_sent: 2026-12-19T18:51:34+00:00
