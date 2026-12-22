@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 808
+message_count: 809
 chain_count: 212
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -2923,11 +2923,12 @@ chains:
   - location: "Somerset coast at Porlock Weir"
     alert_id: 137442
     alert_sent: 2026-12-21T13:09:00+00:00
-    status: open
-    latest_id: 137442
-    latest_sent: 2026-12-21T13:09:00+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137499
+    latest_sent: 2026-12-21T20:45:10+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 137442, type: Alert, sent: 2026-12-21T13:09:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137499, type: Cancel, sent: 2026-12-21T20:45:10+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
