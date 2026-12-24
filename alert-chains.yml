@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 848
-chain_count: 222
+message_count: 854
+chain_count: 224
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2690,12 +2690,12 @@ chains:
   - location: "Chertsey Bourne"
     alert_id: 136975
     alert_sent: 2026-12-19T18:42:35+00:00
-    status: open
-    latest_id: 137715
-    latest_sent: 2026-12-24T08:42:39+00:00
-    duration: 4d 14h
-    duration_hours: 110
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137776
+    latest_sent: 2026-12-24T12:21:55+00:00
+    duration: 4d 18h
+    duration_hours: 114
+    issues: []
     messages:
       - {id: 136975, type: Alert, sent: 2026-12-19T18:42:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137048, type: Update, sent: 2026-12-20T07:53:51+00:00, elapsed: 0d 13h, elapsed_hours: 13, level: possible}
@@ -2708,6 +2708,7 @@ chains:
       - {id: 137652, type: Update, sent: 2026-12-23T08:53:35+00:00, elapsed: 3d 14h, elapsed_hours: 86, level: possible}
       - {id: 137705, type: Update, sent: 2026-12-23T17:50:29+00:00, elapsed: 3d 23h, elapsed_hours: 95, level: possible}
       - {id: 137715, type: Update, sent: 2026-12-24T08:42:39+00:00, elapsed: 4d 14h, elapsed_hours: 110, level: possible}
+      - {id: 137776, type: Cancel, sent: 2026-12-24T12:21:55+00:00, elapsed: 4d 18h, elapsed_hours: 114, level: possible}
   - location: "River Adur East Branch"
     alert_id: 136981
     alert_sent: 2026-12-19T18:51:34+00:00
@@ -2964,13 +2965,14 @@ chains:
     alert_id: 137687
     alert_sent: 2026-12-23T16:11:35+00:00
     status: open
-    latest_id: 137687
-    latest_sent: 2026-12-23T16:11:35+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137788
+    latest_sent: 2026-12-24T14:14:58+00:00
+    duration: 0d 22h
+    duration_hours: 22
     issues: [no_cancel]
     messages:
       - {id: 137687, type: Alert, sent: 2026-12-23T16:11:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 137788, type: Update, sent: 2026-12-24T14:14:58+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: expected}
   - location: "The Suffolk coast at Southwold"
     alert_id: 137688
     alert_sent: 2026-12-23T16:21:00+00:00
@@ -2986,25 +2988,27 @@ chains:
   - location: "Christchurch Harbour"
     alert_id: 137695
     alert_sent: 2026-12-23T16:27:47+00:00
-    status: open
-    latest_id: 137695
-    latest_sent: 2026-12-23T16:27:47+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137782
+    latest_sent: 2026-12-24T13:23:02+00:00
+    duration: 0d 21h
+    duration_hours: 21
+    issues: []
     messages:
       - {id: 137695, type: Alert, sent: 2026-12-23T16:27:47+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137782, type: Cancel, sent: 2026-12-24T13:23:02+00:00, elapsed: 0d 21h, elapsed_hours: 21, level: possible}
   - location: "Tidal Thames riverside from Putney Bridge to Teddington Weir"
     alert_id: 137709
     alert_sent: 2026-12-24T08:18:36+00:00
     status: open
-    latest_id: 137709
-    latest_sent: 2026-12-24T08:18:36+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137794
+    latest_sent: 2026-12-24T15:47:22+00:00
+    duration: 0d 7h
+    duration_hours: 7
     issues: [no_cancel]
     messages:
       - {id: 137709, type: Alert, sent: 2026-12-24T08:18:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137794, type: Update, sent: 2026-12-24T15:47:22+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
   - location: "Hunstanton coast in Norfolk"
     alert_id: 137719
     alert_sent: 2026-12-24T09:32:07+00:00
@@ -3071,3 +3075,25 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 137733, type: Alert, sent: 2026-12-24T10:26:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Devon coast from Start Point to Dawlish Warren"
+    alert_id: 137736
+    alert_sent: 2026-12-24T12:12:31+00:00
+    status: open
+    latest_id: 137736
+    latest_sent: 2026-12-24T12:12:31+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137736, type: Alert, sent: 2026-12-24T12:12:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal Fal Estuary"
+    alert_id: 137766
+    alert_sent: 2026-12-24T11:52:45+00:00
+    status: open
+    latest_id: 137766
+    latest_sent: 2026-12-24T11:52:45+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137766, type: Alert, sent: 2026-12-24T11:52:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
