@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 866
-chain_count: 228
+message_count: 869
+chain_count: 229
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2965,14 +2965,15 @@ chains:
     alert_id: 137687
     alert_sent: 2026-12-23T16:11:35+00:00
     status: open
-    latest_id: 137788
-    latest_sent: 2026-12-24T14:14:58+00:00
-    duration: 0d 22h
-    duration_hours: 22
+    latest_id: 137866
+    latest_sent: 2026-12-25T16:30:27+00:00
+    duration: 2d 0h
+    duration_hours: 48
     issues: [no_cancel]
     messages:
       - {id: 137687, type: Alert, sent: 2026-12-23T16:11:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
       - {id: 137788, type: Update, sent: 2026-12-24T14:14:58+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: expected}
+      - {id: 137866, type: Update, sent: 2026-12-25T16:30:27+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: expected}
   - location: "The Suffolk coast at Southwold"
     alert_id: 137688
     alert_sent: 2026-12-23T16:21:00+00:00
@@ -3000,16 +3001,17 @@ chains:
   - location: "Tidal Thames riverside from Putney Bridge to Teddington Weir"
     alert_id: 137709
     alert_sent: 2026-12-24T08:18:36+00:00
-    status: open
-    latest_id: 137798
-    latest_sent: 2026-12-25T08:44:04+00:00
-    duration: 1d 0h
-    duration_hours: 24
-    issues: [no_cancel]
+    status: closed
+    latest_id: 137872
+    latest_sent: 2026-12-25T17:16:18+00:00
+    duration: 1d 9h
+    duration_hours: 33
+    issues: []
     messages:
       - {id: 137709, type: Alert, sent: 2026-12-24T08:18:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137794, type: Update, sent: 2026-12-24T15:47:22+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
       - {id: 137798, type: Update, sent: 2026-12-25T08:44:04+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
+      - {id: 137872, type: Cancel, sent: 2026-12-25T17:16:18+00:00, elapsed: 1d 9h, elapsed_hours: 33, level: possible}
   - location: "Hunstanton coast in Norfolk"
     alert_id: 137719
     alert_sent: 2026-12-24T09:32:07+00:00
@@ -3149,3 +3151,14 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 137853, type: Alert, sent: 2026-12-25T12:27:44+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal River Avon at Bristol, Pill and Shirehampton"
+    alert_id: 137859
+    alert_sent: 2026-12-25T14:49:00+00:00
+    status: open
+    latest_id: 137859
+    latest_sent: 2026-12-25T14:49:00+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137859, type: Alert, sent: 2026-12-25T14:49:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
