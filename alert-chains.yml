@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 854
-chain_count: 224
+message_count: 866
+chain_count: 228
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3001,14 +3001,15 @@ chains:
     alert_id: 137709
     alert_sent: 2026-12-24T08:18:36+00:00
     status: open
-    latest_id: 137794
-    latest_sent: 2026-12-24T15:47:22+00:00
-    duration: 0d 7h
-    duration_hours: 7
+    latest_id: 137798
+    latest_sent: 2026-12-25T08:44:04+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 137709, type: Alert, sent: 2026-12-24T08:18:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137794, type: Update, sent: 2026-12-24T15:47:22+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
+      - {id: 137798, type: Update, sent: 2026-12-25T08:44:04+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Hunstanton coast in Norfolk"
     alert_id: 137719
     alert_sent: 2026-12-24T09:32:07+00:00
@@ -3024,57 +3025,62 @@ chains:
     alert_id: 137725
     alert_sent: 2026-12-24T10:21:52+00:00
     status: open
-    latest_id: 137725
-    latest_sent: 2026-12-24T10:21:52+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137813
+    latest_sent: 2026-12-25T09:27:21+00:00
+    duration: 0d 23h
+    duration_hours: 23
     issues: [no_cancel]
     messages:
       - {id: 137725, type: Alert, sent: 2026-12-24T10:21:52+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137813, type: Update, sent: 2026-12-25T09:27:21+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Irish Sea from New Brighton to Hoylake"
     alert_id: 137726
     alert_sent: 2026-12-24T10:27:04+00:00
     status: open
-    latest_id: 137726
-    latest_sent: 2026-12-24T10:27:04+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137804
+    latest_sent: 2026-12-25T09:22:16+00:00
+    duration: 0d 23h
+    duration_hours: 23
     issues: [no_cancel]
     messages:
       - {id: 137726, type: Alert, sent: 2026-12-24T10:27:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137804, type: Update, sent: 2026-12-25T09:22:16+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Irish Sea from Hilbre Island to Heswall"
     alert_id: 137729
     alert_sent: 2026-12-24T10:28:25+00:00
     status: open
-    latest_id: 137729
-    latest_sent: 2026-12-24T10:28:25+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137806
+    latest_sent: 2026-12-25T09:22:32+00:00
+    duration: 0d 23h
+    duration_hours: 23
     issues: [no_cancel]
     messages:
       - {id: 137729, type: Alert, sent: 2026-12-24T10:28:25+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137806, type: Update, sent: 2026-12-25T09:22:32+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Dee Estuary from Parkgate to Chester"
     alert_id: 137732
     alert_sent: 2026-12-24T10:30:54+00:00
     status: open
-    latest_id: 137732
-    latest_sent: 2026-12-24T10:30:54+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137808
+    latest_sent: 2026-12-25T09:21:05+00:00
+    duration: 0d 23h
+    duration_hours: 23
     issues: [no_cancel]
     messages:
       - {id: 137732, type: Alert, sent: 2026-12-24T10:30:54+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137808, type: Update, sent: 2026-12-25T09:21:05+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Mersey Estuary from Liverpool and Wirral to Widnes"
     alert_id: 137733
     alert_sent: 2026-12-24T10:26:08+00:00
     status: open
-    latest_id: 137733
-    latest_sent: 2026-12-24T10:26:08+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 137815
+    latest_sent: 2026-12-25T09:29:30+00:00
+    duration: 0d 23h
+    duration_hours: 23
     issues: [no_cancel]
     messages:
       - {id: 137733, type: Alert, sent: 2026-12-24T10:26:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137815, type: Update, sent: 2026-12-25T09:29:30+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "South Devon coast from Start Point to Dawlish Warren"
     alert_id: 137736
     alert_sent: 2026-12-24T12:12:31+00:00
@@ -3090,10 +3096,56 @@ chains:
     alert_id: 137766
     alert_sent: 2026-12-24T11:52:45+00:00
     status: open
-    latest_id: 137766
-    latest_sent: 2026-12-24T11:52:45+00:00
+    latest_id: 137835
+    latest_sent: 2026-12-25T09:51:16+00:00
+    duration: 0d 22h
+    duration_hours: 22
+    issues: [no_cancel]
+    messages:
+      - {id: 137766, type: Alert, sent: 2026-12-24T11:52:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137829, type: Update, sent: 2026-12-25T09:43:30+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 137835, type: Update, sent: 2026-12-25T09:51:16+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+  - location: "South Cornwall coast from Lizard Point to Gribbin Head excluding the Tidal Fal Estuary"
+    alert_id: 137823
+    alert_sent: 2026-12-25T10:00:58+00:00
+    status: open
+    latest_id: 137823
+    latest_sent: 2026-12-25T10:00:58+00:00
     duration: 0d 0h
     duration_hours: 0
     issues: [no_cancel]
     messages:
-      - {id: 137766, type: Alert, sent: 2026-12-24T11:52:45+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 137823, type: Alert, sent: 2026-12-25T10:00:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "South Cornwall coast from Gribbin Head to Rame Head"
+    alert_id: 137830
+    alert_sent: 2026-12-25T09:55:51+00:00
+    status: open
+    latest_id: 137830
+    latest_sent: 2026-12-25T09:55:51+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137830, type: Alert, sent: 2026-12-25T09:55:51+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The tidal Rivers Bure, Ant and Thurne"
+    alert_id: 137837
+    alert_sent: 2026-12-25T09:55:06+00:00
+    status: open
+    latest_id: 137837
+    latest_sent: 2026-12-25T09:55:06+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137837, type: Alert, sent: 2026-12-25T09:55:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Upper River Derwent, Stonethwaite Beck and Derwent Water"
+    alert_id: 137853
+    alert_sent: 2026-12-25T12:27:44+00:00
+    status: open
+    latest_id: 137853
+    latest_sent: 2026-12-25T12:27:44+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 137853, type: Alert, sent: 2026-12-25T12:27:44+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
