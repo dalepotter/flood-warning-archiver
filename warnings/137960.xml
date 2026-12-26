@@ -1,0 +1,75 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261226101120.137960</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-26T10:11:20+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Warning: Irish Sea at New Brighton</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Severe</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-26T10:11:20+00:00</onset>
+    <expires>2026-12-28T10:11:20+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is expected: Irish Sea at New Brighton</headline>
+    <description><![CDATA[High tides are expected to cause flooding this afternoon. 
+
+Flooding is expected between 12:00 PM and 02:00 PM. 
+
+Locations most affected will be Marine Point Leisure and Retail Park. Following today, tides are falling and we are not currently expecting to issue further flood alerts and flood warnings. 
+
+We are closely monitoring the situation . 
+
+Avoid coastal roads, footpaths and carparks, which may be flooded. Do not attempt to walk or drive through flood water. 
+
+This message will be updated by 10:00AM on Sunday 27 December or as the situation changes.]]></description>
+    <instruction><![CDATA[Act now 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/013FWTTME12  
+- act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood warnings are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-warning 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates 
+- call Floodline on 0345 988 1188, using quickdial code 305025]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>3; orange; Severe</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is expected - act now</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>013FWTTME12</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[Irish Sea at New Brighton]]></areaDesc>
+      <polygon>53.4408,-3.05146 53.44182,-3.04285 53.442,-3.04047 53.44034,-3.03849 53.43975,-3.03722 53.43919,-3.03667 53.43883,-3.03664 53.43873,-3.03706 53.43894,-3.03728 53.439,-3.03716 53.43924,-3.0373 53.43982,-3.03817 53.43955,-3.03849 53.43968,-3.03913 53.43983,-3.04063 53.4402,-3.04111 53.44034,-3.04109 53.44031,-3.0414 53.4398,-3.04131 53.43966,-3.04247 53.44008,-3.04259 53.43992,-3.04499 53.43931,-3.04469 53.43887,-3.04719 53.43875,-3.04822 53.43954,-3.04858 53.44008,-3.05158 53.4408,-3.05146</polygon>
+    </area>
+  </info>
+</alert>
