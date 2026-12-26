@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 897
-chain_count: 245
+message_count: 918
+chain_count: 252
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -2964,38 +2964,41 @@ chains:
   - location: "Coast from Gretna to Silloth"
     alert_id: 137680
     alert_sent: 2026-12-26T08:31:34+00:00
-    status: open
-    latest_id: 137680
-    latest_sent: 2026-12-26T08:31:34+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138053
+    latest_sent: 2026-12-26T15:14:30+00:00
+    duration: 0d 7h
+    duration_hours: 7
+    issues: []
     messages:
       - {id: 137680, type: Alert, sent: 2026-12-26T08:31:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138053, type: Cancel, sent: 2026-12-26T15:14:30+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
   - location: "Coast at North Morecambe Bay"
     alert_id: 137682
     alert_sent: 2026-12-26T08:30:22+00:00
-    status: open
-    latest_id: 137682
-    latest_sent: 2026-12-26T08:30:22+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138065
+    latest_sent: 2026-12-26T15:17:00+00:00
+    duration: 0d 7h
+    duration_hours: 7
+    issues: []
     messages:
       - {id: 137682, type: Alert, sent: 2026-12-26T08:30:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138065, type: Cancel, sent: 2026-12-26T15:17:00+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
   - location: "South Hayling and South Eastoke seafront"
     alert_id: 137687
     alert_sent: 2026-12-23T16:11:35+00:00
-    status: open
-    latest_id: 137866
-    latest_sent: 2026-12-25T16:30:27+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138173
+    latest_sent: 2026-12-26T17:36:36+00:00
+    duration: 3d 1h
+    duration_hours: 73
+    issues: [level_change]
     messages:
       - {id: 137687, type: Alert, sent: 2026-12-23T16:11:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
       - {id: 137788, type: Update, sent: 2026-12-24T14:14:58+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: expected}
       - {id: 137866, type: Update, sent: 2026-12-25T16:30:27+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: expected}
+      - {id: 138173, type: Cancel, sent: 2026-12-26T17:36:36+00:00, elapsed: 3d 1h, elapsed_hours: 73, level: possible}
   - location: "The Suffolk coast at Southwold"
     alert_id: 137688
     alert_sent: 2026-12-23T16:21:00+00:00
@@ -3188,14 +3191,15 @@ chains:
   - location: "Tidal River Avon at Bristol, Pill and Shirehampton"
     alert_id: 137859
     alert_sent: 2026-12-25T14:49:00+00:00
-    status: open
-    latest_id: 137859
-    latest_sent: 2026-12-25T14:49:00+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138071
+    latest_sent: 2026-12-26T15:33:53+00:00
+    duration: 1d 1h
+    duration_hours: 25
+    issues: []
     messages:
       - {id: 137859, type: Alert, sent: 2026-12-25T14:49:00+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138071, type: Cancel, sent: 2026-12-26T15:33:53+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: possible}
   - location: "Keswick Campsite"
     alert_id: 137892
     alert_sent: 2026-12-26T08:32:35+00:00
@@ -3210,14 +3214,15 @@ chains:
   - location: "Coast at Barrow in Furness"
     alert_id: 137898
     alert_sent: 2026-12-26T08:29:06+00:00
-    status: open
-    latest_id: 137898
-    latest_sent: 2026-12-26T08:29:06+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138059
+    latest_sent: 2026-12-26T15:15:52+00:00
+    duration: 0d 7h
+    duration_hours: 7
+    issues: []
     messages:
       - {id: 137898, type: Alert, sent: 2026-12-26T08:29:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138059, type: Cancel, sent: 2026-12-26T15:15:52+00:00, elapsed: 0d 7h, elapsed_hours: 7, level: possible}
   - location: "Rivers Brathay, Rothay and Winster"
     alert_id: 137916
     alert_sent: 2026-12-26T09:11:10+00:00
@@ -3232,25 +3237,29 @@ chains:
   - location: "Wyre estuary from Fleetwood and Knott End to Little Eccleston"
     alert_id: 137942
     alert_sent: 2026-12-26T09:47:27+00:00
-    status: open
-    latest_id: 137942
-    latest_sent: 2026-12-26T09:47:27+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138102
+    latest_sent: 2026-12-26T16:04:37+00:00
+    duration: 0d 6h
+    duration_hours: 6
+    issues: []
     messages:
       - {id: 137942, type: Alert, sent: 2026-12-26T09:47:27+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138096, type: Update, sent: 2026-12-26T15:57:05+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
+      - {id: 138102, type: Cancel, sent: 2026-12-26T16:04:37+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
   - location: "Coast from Heysham to Cockerham"
     alert_id: 137944
     alert_sent: 2026-12-26T09:45:16+00:00
-    status: open
-    latest_id: 137944
-    latest_sent: 2026-12-26T09:45:16+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138115
+    latest_sent: 2026-12-26T16:10:06+00:00
+    duration: 0d 6h
+    duration_hours: 6
+    issues: []
     messages:
       - {id: 137944, type: Alert, sent: 2026-12-26T09:45:16+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138090, type: Update, sent: 2026-12-26T15:50:57+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
+      - {id: 138115, type: Cancel, sent: 2026-12-26T16:10:06+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
   - location: "Irish Sea at New Brighton"
     alert_id: 137960
     alert_sent: 2026-12-26T10:11:20+00:00
@@ -3287,14 +3296,15 @@ chains:
   - location: "Rivers Lowther and Eamont"
     alert_id: 138004
     alert_sent: 2026-12-26T10:55:11+00:00
-    status: open
-    latest_id: 138004
-    latest_sent: 2026-12-26T10:55:11+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138104
+    latest_sent: 2026-12-26T16:04:30+00:00
+    duration: 0d 5h
+    duration_hours: 5
+    issues: []
     messages:
       - {id: 138004, type: Alert, sent: 2026-12-26T10:55:11+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138104, type: Cancel, sent: 2026-12-26T16:04:30+00:00, elapsed: 0d 5h, elapsed_hours: 5, level: possible}
   - location: "Rivers Cocker, Marron and Derwent"
     alert_id: 138010
     alert_sent: 2026-12-26T11:28:57+00:00
@@ -3309,14 +3319,15 @@ chains:
   - location: "Rivers Kent and Bela"
     alert_id: 138016
     alert_sent: 2026-12-26T11:31:36+00:00
-    status: open
-    latest_id: 138016
-    latest_sent: 2026-12-26T11:31:36+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138161
+    latest_sent: 2026-12-26T17:12:04+00:00
+    duration: 0d 6h
+    duration_hours: 6
+    issues: []
     messages:
       - {id: 138016, type: Alert, sent: 2026-12-26T11:31:36+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138161, type: Cancel, sent: 2026-12-26T17:12:04+00:00, elapsed: 0d 6h, elapsed_hours: 6, level: possible}
   - location: "Rivers Wampool and Ellen"
     alert_id: 138023
     alert_sent: 2026-12-26T11:45:09+00:00
@@ -3331,22 +3342,102 @@ chains:
   - location: "Rivers Duddon, Crake and Mill Beck"
     alert_id: 138035
     alert_sent: 2026-12-26T12:38:27+00:00
-    status: open
-    latest_id: 138035
-    latest_sent: 2026-12-26T12:38:27+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138167
+    latest_sent: 2026-12-26T17:14:30+00:00
+    duration: 0d 5h
+    duration_hours: 5
+    issues: []
     messages:
       - {id: 138035, type: Alert, sent: 2026-12-26T12:38:27+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138167, type: Cancel, sent: 2026-12-26T17:14:30+00:00, elapsed: 0d 5h, elapsed_hours: 5, level: possible}
   - location: "River Rede"
     alert_id: 138037
     alert_sent: 2026-12-26T12:48:26+00:00
+    status: closed
+    latest_id: 138139
+    latest_sent: 2026-12-26T17:06:35+00:00
+    duration: 0d 4h
+    duration_hours: 4
+    issues: []
+    messages:
+      - {id: 138037, type: Alert, sent: 2026-12-26T12:48:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138139, type: Cancel, sent: 2026-12-26T17:06:35+00:00, elapsed: 0d 4h, elapsed_hours: 4, level: possible}
+  - location: "Upper River Tees"
+    alert_id: 138047
+    alert_sent: 2026-12-26T12:58:08+00:00
+    status: closed
+    latest_id: 138133
+    latest_sent: 2026-12-26T17:04:55+00:00
+    duration: 0d 4h
+    duration_hours: 4
+    issues: []
+    messages:
+      - {id: 138047, type: Alert, sent: 2026-12-26T12:58:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138133, type: Cancel, sent: 2026-12-26T17:04:55+00:00, elapsed: 0d 4h, elapsed_hours: 4, level: possible}
+  - location: "Upper Bristol Avon area"
+    alert_id: 138077
+    alert_sent: 2026-12-26T15:39:53+00:00
     status: open
-    latest_id: 138037
-    latest_sent: 2026-12-26T12:48:26+00:00
+    latest_id: 138077
+    latest_sent: 2026-12-26T15:39:53+00:00
     duration: 0d 0h
     duration_hours: 0
     issues: [no_cancel]
     messages:
-      - {id: 138037, type: Alert, sent: 2026-12-26T12:48:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138077, type: Alert, sent: 2026-12-26T15:39:53+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Mid Bristol Avon area"
+    alert_id: 138083
+    alert_sent: 2026-12-26T15:42:56+00:00
+    status: open
+    latest_id: 138083
+    latest_sent: 2026-12-26T15:42:56+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138083, type: Alert, sent: 2026-12-26T15:42:56+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Isle of Sheppey and coast from Kemsley to Seasalter"
+    alert_id: 138121
+    alert_sent: 2026-12-26T17:09:34+00:00
+    status: open
+    latest_id: 138121
+    latest_sent: 2026-12-26T17:09:34+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138121, type: Alert, sent: 2026-12-26T17:09:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Coast from Whitstable to Margate"
+    alert_id: 138125
+    alert_sent: 2026-12-26T17:09:04+00:00
+    status: open
+    latest_id: 138125
+    latest_sent: 2026-12-26T17:09:04+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138125, type: Alert, sent: 2026-12-26T17:09:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal Medway, Medway estuary and Isle of Grain"
+    alert_id: 138127
+    alert_sent: 2026-12-26T17:08:22+00:00
+    status: open
+    latest_id: 138127
+    latest_sent: 2026-12-26T17:08:22+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138127, type: Alert, sent: 2026-12-26T17:08:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Coast from Dartford to Allhallows"
+    alert_id: 138129
+    alert_sent: 2026-12-26T17:07:18+00:00
+    status: open
+    latest_id: 138129
+    latest_sent: 2026-12-26T17:07:18+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138129, type: Alert, sent: 2026-12-26T17:07:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
