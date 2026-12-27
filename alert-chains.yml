@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 919
-chain_count: 252
+message_count: 924
+chain_count: 257
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3442,3 +3442,58 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 138129, type: Alert, sent: 2026-12-26T17:07:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
+    alert_id: 138185
+    alert_sent: 2026-12-27T08:08:30+00:00
+    status: open
+    latest_id: 138185
+    latest_sent: 2026-12-27T08:08:30+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138185, type: Alert, sent: 2026-12-27T08:08:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Bawdsey Quay and Felixstowe Ferry"
+    alert_id: 138191
+    alert_sent: 2026-12-27T08:18:31+00:00
+    status: open
+    latest_id: 138191
+    latest_sent: 2026-12-27T08:18:31+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138191, type: Alert, sent: 2026-12-27T08:18:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+  - location: "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
+    alert_id: 138197
+    alert_sent: 2026-12-27T08:25:26+00:00
+    status: open
+    latest_id: 138197
+    latest_sent: 2026-12-27T08:25:26+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138197, type: Alert, sent: 2026-12-27T08:25:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries"
+    alert_id: 138203
+    alert_sent: 2026-12-27T08:30:57+00:00
+    status: open
+    latest_id: 138203
+    latest_sent: 2026-12-27T08:30:57+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138203, type: Alert, sent: 2026-12-27T08:30:57+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The Essex coast at Coalhouse Fort"
+    alert_id: 138209
+    alert_sent: 2026-12-27T08:36:58+00:00
+    status: open
+    latest_id: 138209
+    latest_sent: 2026-12-27T08:36:58+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138209, type: Alert, sent: 2026-12-27T08:36:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
