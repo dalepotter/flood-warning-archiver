@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 924
-chain_count: 257
+message_count: 942
+chain_count: 260
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3051,68 +3051,73 @@ chains:
   - location: "Mersey Estuary at Warrington"
     alert_id: 137725
     alert_sent: 2026-12-24T10:21:52+00:00
-    status: open
-    latest_id: 137954
-    latest_sent: 2026-12-26T10:10:01+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138249
+    latest_sent: 2026-12-27T09:22:18+00:00
+    duration: 2d 23h
+    duration_hours: 71
+    issues: []
     messages:
       - {id: 137725, type: Alert, sent: 2026-12-24T10:21:52+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137813, type: Update, sent: 2026-12-25T09:27:21+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
       - {id: 137954, type: Update, sent: 2026-12-26T10:10:01+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138249, type: Cancel, sent: 2026-12-27T09:22:18+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "Irish Sea from New Brighton to Hoylake"
     alert_id: 137726
     alert_sent: 2026-12-24T10:27:04+00:00
-    status: open
-    latest_id: 137949
-    latest_sent: 2026-12-26T10:07:43+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138256
+    latest_sent: 2026-12-27T09:21:39+00:00
+    duration: 2d 23h
+    duration_hours: 71
+    issues: []
     messages:
       - {id: 137726, type: Alert, sent: 2026-12-24T10:27:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137804, type: Update, sent: 2026-12-25T09:22:16+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
       - {id: 137949, type: Update, sent: 2026-12-26T10:07:43+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138256, type: Cancel, sent: 2026-12-27T09:21:39+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "Irish Sea from Hilbre Island to Heswall"
     alert_id: 137729
     alert_sent: 2026-12-24T10:28:25+00:00
-    status: open
-    latest_id: 137956
-    latest_sent: 2026-12-26T10:10:39+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138253
+    latest_sent: 2026-12-27T09:21:57+00:00
+    duration: 2d 23h
+    duration_hours: 71
+    issues: []
     messages:
       - {id: 137729, type: Alert, sent: 2026-12-24T10:28:25+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137806, type: Update, sent: 2026-12-25T09:22:32+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
       - {id: 137956, type: Update, sent: 2026-12-26T10:10:39+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138253, type: Cancel, sent: 2026-12-27T09:21:57+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "Dee Estuary from Parkgate to Chester"
     alert_id: 137732
     alert_sent: 2026-12-24T10:30:54+00:00
-    status: open
-    latest_id: 137947
-    latest_sent: 2026-12-26T10:05:46+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138239
+    latest_sent: 2026-12-27T09:22:52+00:00
+    duration: 2d 23h
+    duration_hours: 71
+    issues: []
     messages:
       - {id: 137732, type: Alert, sent: 2026-12-24T10:30:54+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137808, type: Update, sent: 2026-12-25T09:21:05+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
       - {id: 137947, type: Update, sent: 2026-12-26T10:05:46+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138239, type: Cancel, sent: 2026-12-27T09:22:52+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "Mersey Estuary from Liverpool and Wirral to Widnes"
     alert_id: 137733
     alert_sent: 2026-12-24T10:26:08+00:00
-    status: open
-    latest_id: 137957
-    latest_sent: 2026-12-26T10:09:12+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138257
+    latest_sent: 2026-12-27T09:21:08+00:00
+    duration: 2d 23h
+    duration_hours: 71
+    issues: []
     messages:
       - {id: 137733, type: Alert, sent: 2026-12-24T10:26:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137815, type: Update, sent: 2026-12-25T09:29:30+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
       - {id: 137957, type: Update, sent: 2026-12-26T10:09:12+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138257, type: Cancel, sent: 2026-12-27T09:21:08+00:00, elapsed: 2d 23h, elapsed_hours: 71, level: possible}
   - location: "South Devon coast from Start Point to Dawlish Warren"
     alert_id: 137736
     alert_sent: 2026-12-24T12:12:31+00:00
@@ -3167,27 +3172,29 @@ chains:
     alert_id: 137837
     alert_sent: 2026-12-25T09:55:06+00:00
     status: open
-    latest_id: 137894
-    latest_sent: 2026-12-26T07:59:13+00:00
-    duration: 0d 22h
-    duration_hours: 22
+    latest_id: 138221
+    latest_sent: 2026-12-27T08:49:39+00:00
+    duration: 1d 23h
+    duration_hours: 47
     issues: [no_cancel]
     messages:
       - {id: 137837, type: Alert, sent: 2026-12-25T09:55:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137894, type: Update, sent: 2026-12-26T07:59:13+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 138221, type: Update, sent: 2026-12-27T08:49:39+00:00, elapsed: 1d 23h, elapsed_hours: 47, level: possible}
   - location: "Upper River Derwent, Stonethwaite Beck and Derwent Water"
     alert_id: 137853
     alert_sent: 2026-12-25T12:27:44+00:00
     status: open
-    latest_id: 138000
-    latest_sent: 2026-12-26T10:31:14+00:00
-    duration: 0d 22h
-    duration_hours: 22
+    latest_id: 138238
+    latest_sent: 2026-12-27T09:07:28+00:00
+    duration: 1d 21h
+    duration_hours: 45
     issues: [no_cancel]
     messages:
       - {id: 137853, type: Alert, sent: 2026-12-25T12:27:44+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137996, type: Update, sent: 2026-12-26T10:16:37+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
       - {id: 138000, type: Update, sent: 2026-12-26T10:31:14+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 138238, type: Update, sent: 2026-12-27T09:07:28+00:00, elapsed: 1d 21h, elapsed_hours: 45, level: possible}
   - location: "Tidal River Avon at Bristol, Pill and Shirehampton"
     alert_id: 137859
     alert_sent: 2026-12-25T14:49:00+00:00
@@ -3204,13 +3211,14 @@ chains:
     alert_id: 137892
     alert_sent: 2026-12-26T08:32:35+00:00
     status: open
-    latest_id: 137892
-    latest_sent: 2026-12-26T08:32:35+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138245
+    latest_sent: 2026-12-27T09:13:01+00:00
+    duration: 1d 1h
+    duration_hours: 25
     issues: [no_cancel]
     messages:
       - {id: 137892, type: Alert, sent: 2026-12-26T08:32:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 138245, type: Update, sent: 2026-12-27T09:13:01+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: expected}
   - location: "Coast at Barrow in Furness"
     alert_id: 137898
     alert_sent: 2026-12-26T08:29:06+00:00
@@ -3227,13 +3235,14 @@ chains:
     alert_id: 137916
     alert_sent: 2026-12-26T09:11:10+00:00
     status: open
-    latest_id: 137916
-    latest_sent: 2026-12-26T09:11:10+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138260
+    latest_sent: 2026-12-27T09:19:12+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 137916, type: Alert, sent: 2026-12-26T09:11:10+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138260, type: Update, sent: 2026-12-27T09:19:12+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Wyre estuary from Fleetwood and Knott End to Little Eccleston"
     alert_id: 137942
     alert_sent: 2026-12-26T09:47:27+00:00
@@ -3263,25 +3272,27 @@ chains:
   - location: "Irish Sea at New Brighton"
     alert_id: 137960
     alert_sent: 2026-12-26T10:11:20+00:00
-    status: open
-    latest_id: 137960
-    latest_sent: 2026-12-26T10:11:20+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138244
+    latest_sent: 2026-12-27T09:22:34+00:00
+    duration: 0d 23h
+    duration_hours: 23
+    issues: [level_change]
     messages:
       - {id: 137960, type: Alert, sent: 2026-12-26T10:11:20+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 138244, type: Cancel, sent: 2026-12-27T09:22:34+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Mersey Estuary at Arpley Bridge, Warrington"
     alert_id: 137965
     alert_sent: 2026-12-26T10:11:58+00:00
-    status: open
-    latest_id: 137965
-    latest_sent: 2026-12-26T10:11:58+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138259
+    latest_sent: 2026-12-27T09:19:30+00:00
+    duration: 0d 23h
+    duration_hours: 23
+    issues: [level_change]
     messages:
       - {id: 137965, type: Alert, sent: 2026-12-26T10:11:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 138259, type: Cancel, sent: 2026-12-27T09:19:30+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "Rivers Ehen, Calder, Irt and Esk"
     alert_id: 137972
     alert_sent: 2026-12-26T10:11:17+00:00
@@ -3309,14 +3320,15 @@ chains:
   - location: "Rivers Cocker, Marron and Derwent"
     alert_id: 138010
     alert_sent: 2026-12-26T11:28:57+00:00
-    status: open
-    latest_id: 138010
-    latest_sent: 2026-12-26T11:28:57+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138231
+    latest_sent: 2026-12-27T08:59:42+00:00
+    duration: 0d 22h
+    duration_hours: 22
+    issues: []
     messages:
       - {id: 138010, type: Alert, sent: 2026-12-26T11:28:57+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138231, type: Cancel, sent: 2026-12-27T08:59:42+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
   - location: "Rivers Kent and Bela"
     alert_id: 138016
     alert_sent: 2026-12-26T11:31:36+00:00
@@ -3332,14 +3344,15 @@ chains:
   - location: "Rivers Wampool and Ellen"
     alert_id: 138023
     alert_sent: 2026-12-26T11:45:09+00:00
-    status: open
-    latest_id: 138023
-    latest_sent: 2026-12-26T11:45:09+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138225
+    latest_sent: 2026-12-27T08:56:33+00:00
+    duration: 0d 21h
+    duration_hours: 21
+    issues: []
     messages:
       - {id: 138023, type: Alert, sent: 2026-12-26T11:45:09+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138225, type: Cancel, sent: 2026-12-27T08:56:33+00:00, elapsed: 0d 21h, elapsed_hours: 21, level: possible}
   - location: "Rivers Duddon, Crake and Mill Beck"
     alert_id: 138035
     alert_sent: 2026-12-26T12:38:27+00:00
@@ -3379,25 +3392,27 @@ chains:
   - location: "Upper Bristol Avon area"
     alert_id: 138077
     alert_sent: 2026-12-26T15:39:53+00:00
-    status: open
-    latest_id: 138077
-    latest_sent: 2026-12-26T15:39:53+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138307
+    latest_sent: 2026-12-27T10:44:55+00:00
+    duration: 0d 19h
+    duration_hours: 19
+    issues: []
     messages:
       - {id: 138077, type: Alert, sent: 2026-12-26T15:39:53+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138307, type: Cancel, sent: 2026-12-27T10:44:55+00:00, elapsed: 0d 19h, elapsed_hours: 19, level: possible}
   - location: "Mid Bristol Avon area"
     alert_id: 138083
     alert_sent: 2026-12-26T15:42:56+00:00
-    status: open
-    latest_id: 138083
-    latest_sent: 2026-12-26T15:42:56+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138313
+    latest_sent: 2026-12-27T10:47:24+00:00
+    duration: 0d 19h
+    duration_hours: 19
+    issues: []
     messages:
       - {id: 138083, type: Alert, sent: 2026-12-26T15:42:56+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138313, type: Cancel, sent: 2026-12-27T10:47:24+00:00, elapsed: 0d 19h, elapsed_hours: 19, level: possible}
   - location: "Isle of Sheppey and coast from Kemsley to Seasalter"
     alert_id: 138121
     alert_sent: 2026-12-26T17:09:34+00:00
@@ -3497,3 +3512,36 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 138209, type: Alert, sent: 2026-12-27T08:36:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "The tidal Deben estuary"
+    alert_id: 138215
+    alert_sent: 2026-12-27T08:44:10+00:00
+    status: open
+    latest_id: 138215
+    latest_sent: 2026-12-27T08:44:10+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138215, type: Alert, sent: 2026-12-27T08:44:10+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal Thames riverside from Putney Bridge to Teddington Weir"
+    alert_id: 138237
+    alert_sent: 2026-12-27T09:15:30+00:00
+    status: open
+    latest_id: 138237
+    latest_sent: 2026-12-27T09:15:30+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138237, type: Alert, sent: 2026-12-27T09:15:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Tidal Thames riverside from the Thames Barrier to Putney Bridge"
+    alert_id: 138267
+    alert_sent: 2026-12-27T09:27:07+00:00
+    status: open
+    latest_id: 138267
+    latest_sent: 2026-12-27T09:27:07+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138267, type: Alert, sent: 2026-12-27T09:27:07+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
