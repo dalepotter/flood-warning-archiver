@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 942
-chain_count: 260
+message_count: 955
+chain_count: 261
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3417,131 +3417,154 @@ chains:
     alert_id: 138121
     alert_sent: 2026-12-26T17:09:34+00:00
     status: open
-    latest_id: 138121
-    latest_sent: 2026-12-26T17:09:34+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138335
+    latest_sent: 2026-12-27T16:46:26+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 138121, type: Alert, sent: 2026-12-26T17:09:34+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138335, type: Update, sent: 2026-12-27T16:46:26+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Coast from Whitstable to Margate"
     alert_id: 138125
     alert_sent: 2026-12-26T17:09:04+00:00
     status: open
-    latest_id: 138125
-    latest_sent: 2026-12-26T17:09:04+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138341
+    latest_sent: 2026-12-27T16:45:01+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 138125, type: Alert, sent: 2026-12-26T17:09:04+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138341, type: Update, sent: 2026-12-27T16:45:01+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Tidal Medway, Medway estuary and Isle of Grain"
     alert_id: 138127
     alert_sent: 2026-12-26T17:08:22+00:00
     status: open
-    latest_id: 138127
-    latest_sent: 2026-12-26T17:08:22+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138345
+    latest_sent: 2026-12-27T16:48:26+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 138127, type: Alert, sent: 2026-12-26T17:08:22+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138345, type: Update, sent: 2026-12-27T16:48:26+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Coast from Dartford to Allhallows"
     alert_id: 138129
     alert_sent: 2026-12-26T17:07:18+00:00
     status: open
-    latest_id: 138129
-    latest_sent: 2026-12-26T17:07:18+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138357
+    latest_sent: 2026-12-27T16:47:48+00:00
+    duration: 1d 0h
+    duration_hours: 24
     issues: [no_cancel]
     messages:
       - {id: 138129, type: Alert, sent: 2026-12-26T17:07:18+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138357, type: Update, sent: 2026-12-27T16:47:48+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "The Suffolk and Essex coast from Felixstowe to Clacton including Orwell and Stour estuaries"
     alert_id: 138185
     alert_sent: 2026-12-27T08:08:30+00:00
-    status: open
-    latest_id: 138185
-    latest_sent: 2026-12-27T08:08:30+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138342
+    latest_sent: 2026-12-27T16:32:13+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 138185, type: Alert, sent: 2026-12-27T08:08:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138342, type: Cancel, sent: 2026-12-27T16:32:13+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "Bawdsey Quay and Felixstowe Ferry"
     alert_id: 138191
     alert_sent: 2026-12-27T08:18:31+00:00
-    status: open
-    latest_id: 138191
-    latest_sent: 2026-12-27T08:18:31+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138327
+    latest_sent: 2026-12-27T16:20:03+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: [level_change]
     messages:
       - {id: 138191, type: Alert, sent: 2026-12-27T08:18:31+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+      - {id: 138327, type: Cancel, sent: 2026-12-27T16:20:03+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "The Essex coast from Clacton to and including, St Peters Flat and the Colne and Blackwater estuaries"
     alert_id: 138197
     alert_sent: 2026-12-27T08:25:26+00:00
-    status: open
-    latest_id: 138197
-    latest_sent: 2026-12-27T08:25:26+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138350
+    latest_sent: 2026-12-27T16:35:41+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 138197, type: Alert, sent: 2026-12-27T08:25:26+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138350, type: Cancel, sent: 2026-12-27T16:35:41+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "The Essex coast from St Peters Flat to and including Shoeburyness and the Crouch and Roach estuaries"
     alert_id: 138203
     alert_sent: 2026-12-27T08:30:57+00:00
-    status: open
-    latest_id: 138203
-    latest_sent: 2026-12-27T08:30:57+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138358
+    latest_sent: 2026-12-27T16:38:09+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 138203, type: Alert, sent: 2026-12-27T08:30:57+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138358, type: Cancel, sent: 2026-12-27T16:38:09+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "The Essex coast at Coalhouse Fort"
     alert_id: 138209
     alert_sent: 2026-12-27T08:36:58+00:00
-    status: open
-    latest_id: 138209
-    latest_sent: 2026-12-27T08:36:58+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138366
+    latest_sent: 2026-12-27T16:41:49+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 138209, type: Alert, sent: 2026-12-27T08:36:58+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138366, type: Cancel, sent: 2026-12-27T16:41:49+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "The tidal Deben estuary"
     alert_id: 138215
     alert_sent: 2026-12-27T08:44:10+00:00
-    status: open
-    latest_id: 138215
-    latest_sent: 2026-12-27T08:44:10+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138333
+    latest_sent: 2026-12-27T16:26:04+00:00
+    duration: 0d 8h
+    duration_hours: 8
+    issues: []
     messages:
       - {id: 138215, type: Alert, sent: 2026-12-27T08:44:10+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138333, type: Cancel, sent: 2026-12-27T16:26:04+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
   - location: "Tidal Thames riverside from Putney Bridge to Teddington Weir"
     alert_id: 138237
     alert_sent: 2026-12-27T09:15:30+00:00
     status: open
-    latest_id: 138237
-    latest_sent: 2026-12-27T09:15:30+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138393
+    latest_sent: 2026-12-27T18:21:18+00:00
+    duration: 0d 9h
+    duration_hours: 9
     issues: [no_cancel]
     messages:
       - {id: 138237, type: Alert, sent: 2026-12-27T09:15:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138393, type: Update, sent: 2026-12-27T18:21:18+00:00, elapsed: 0d 9h, elapsed_hours: 9, level: possible}
   - location: "Tidal Thames riverside from the Thames Barrier to Putney Bridge"
     alert_id: 138267
     alert_sent: 2026-12-27T09:27:07+00:00
     status: open
-    latest_id: 138267
-    latest_sent: 2026-12-27T09:27:07+00:00
-    duration: 0d 0h
-    duration_hours: 0
+    latest_id: 138389
+    latest_sent: 2026-12-27T18:16:35+00:00
+    duration: 0d 9h
+    duration_hours: 9
     issues: [no_cancel]
     messages:
       - {id: 138267, type: Alert, sent: 2026-12-27T09:27:07+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138389, type: Update, sent: 2026-12-27T18:16:35+00:00, elapsed: 0d 9h, elapsed_hours: 9, level: possible}
+  - location: "The Suffolk coast at Southwold"
+    alert_id: 138320
+    alert_sent: 2026-12-27T16:10:56+00:00
+    status: closed
+    latest_id: 138320
+    latest_sent: 2026-12-27T16:10:56+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [root_not_alert]
+    messages:
+      - {id: 138320, type: Cancel, sent: 2026-12-27T16:10:56+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}

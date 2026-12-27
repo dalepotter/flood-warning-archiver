@@ -1,0 +1,70 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261227162003.138327</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-27T16:20:03+00:00</sent>
+  <status>Actual</status>
+  <msgType>Cancel</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <references>www.gov.uk/environment-agency,2.49.0.1.826.1.20261227081831.138191,2026-12-27T08:18:31+00:00</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Alert: Bawdsey Quay and Felixstowe Ferry</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Minor</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-27T16:20:03+00:00</onset>
+    <expires>2026-12-28T16:20:03+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is possible: Bawdsey Quay and Felixstowe Ferry</headline>
+    <description><![CDATA[There is no longer a threat of flooding.
+We do not expect to see similar impacts from the next high tide.  
+We will continue to monitor the situation and will issue further alerts or warnings if necessary.  
+Continue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  ]]></description>
+    <instruction><![CDATA[Be prepared 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/054FWCDV4A1  
+- get ready to act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood alerts are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-alert 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates
+- call Floodline on 0345 988 1188, using quickdial code 313578]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>1; green; Minor</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is possible - be prepared</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>054FWCDV4A1</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[Bawdsey Quay and Felixstowe Ferry]]></areaDesc>
+      <polygon>51.99397,1.39437 51.99404,1.39512 51.9943,1.39517 51.99408,1.39558 51.99379,1.39599 51.99351,1.39647 51.99352,1.39729 51.99375,1.399 51.9938,1.39925 51.99367,1.39969 51.9933,1.39998 51.99328,1.39951 51.99318,1.39921 51.99296,1.3987 51.99284,1.39852 51.99266,1.39833 51.99253,1.39811 51.9925,1.39779 51.99251,1.39741 51.99241,1.3972 51.99227,1.39713 51.99205,1.39709 51.99175,1.39744 51.99146,1.39748 51.9912,1.39793 51.99096,1.398 51.99085,1.39813 51.99068,1.39827 51.99054,1.39843 51.99041,1.39862 51.99019,1.39864 51.98997,1.39874 51.98975,1.39878 51.98962,1.39894 51.98922,1.39921 51.98906,1.39905 51.98884,1.39865 51.98883,1.39842 51.98873,1.39826 51.98861,1.39791 51.98846,1.39763 51.98839,1.39725 51.98825,1.39713 51.98832,1.39683 51.98816,1.39659 51.98795,1.39634 51.9874,1.39455 51.98735,1.39417 51.9875,1.39396 51.988,1.394 51.98859,1.39412 51.99036,1.39414 51.99044,1.39458 51.99073,1.3946 51.99173,1.39452 51.9926,1.39458 51.99397,1.39437</polygon>
+      <polygon>51.98933,1.38843 51.98949,1.3885 51.98954,1.38883 51.98973,1.38957 51.99,1.38956 51.99019,1.38984 51.99004,1.39023 51.98985,1.39045 51.98961,1.39064 51.98951,1.39092 51.98942,1.39109 51.98935,1.39143 51.98757,1.39076 51.9877,1.3906 51.9879,1.39057 51.98815,1.39074 51.98833,1.39069 51.98859,1.39019 51.98892,1.38904 51.98904,1.38877 51.9891,1.38888 51.98933,1.38843</polygon>
+    </area>
+  </info>
+</alert>
