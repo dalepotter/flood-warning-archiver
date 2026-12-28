@@ -1,0 +1,69 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261228165338.138533</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-28T16:53:38+00:00</sent>
+  <status>Actual</status>
+  <msgType>Cancel</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <references>www.gov.uk/environment-agency,2.49.0.1.826.1.20261227083658.138209,2026-12-27T08:36:58+00:00 www.gov.uk/environment-agency,2.49.0.1.826.1.20261227164149.138366,2026-12-27T16:41:49+00:00 www.gov.uk/environment-agency,2.49.0.1.826.1.20261228091542.138443,2026-12-28T09:15:42+00:00</references>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Alert: The Essex coast at Coalhouse Fort</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Minor</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-28T16:53:38+00:00</onset>
+    <expires>2026-12-29T16:53:38+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is possible: The Essex coast at Coalhouse Fort</headline>
+    <description><![CDATA[There is no longer a threat of flooding.
+We do not expect to see similar impacts from the next high tide.  
+We will continue to monitor the situation and will issue further alerts or warnings if necessary.  
+Continue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  ]]></description>
+    <instruction><![CDATA[Be prepared 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/051WACDV5B3a  
+- get ready to act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood alerts are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-alert 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates
+- call Floodline on 0345 988 1188, using quickdial code 213686]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>1; green; Minor</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is possible - be prepared</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>051WACDV5B3a</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[The Essex coast at Coalhouse Fort]]></areaDesc>
+      <polygon>51.46646,0.43384 51.466,0.43468 51.46555,0.43524 51.46497,0.43535 51.46462,0.43565 51.46207,0.4347 51.46206,0.43429 51.46165,0.43395 51.4614,0.43371 51.46108,0.4332 51.46057,0.43205 51.46023,0.43166 51.46002,0.43124 51.4598,0.43094 51.45953,0.43037 51.45929,0.43028 51.45945,0.42991 51.45958,0.43021 51.46007,0.43071 51.46029,0.43056 51.4601,0.43027 51.45994,0.42994 51.45968,0.42964 51.45952,0.42894 51.45931,0.42864 51.45918,0.42794 51.45906,0.42759 51.45893,0.42707 51.45887,0.42666 51.45855,0.42589 51.45851,0.42552 51.45831,0.4246 51.45839,0.42447 51.45864,0.42452 51.45888,0.42427 51.45909,0.42399 51.45922,0.42377 51.45979,0.42299 51.46008,0.42301 51.46031,0.42314 51.46058,0.42309 51.46097,0.4227 51.46155,0.42245 51.46182,0.42255 51.46225,0.42252 51.46286,0.42264 51.464,0.4231 51.46426,0.42358 51.46447,0.4237 51.46485,0.42381 51.46516,0.42411 51.46558,0.42394 51.46567,0.42423 51.46638,0.42428 51.46647,0.42447 51.46637,0.42487 51.46624,0.42521 51.4662,0.42613 51.46628,0.42648 51.46633,0.427 51.46627,0.42737 51.46627,0.42806 51.4662,0.42863 51.46629,0.42947 51.46626,0.43045 51.46646,0.43098 51.46655,0.43113 51.46643,0.43184 51.46664,0.43257 51.46646,0.43384</polygon>
+    </area>
+  </info>
+</alert>

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cap-xml.prd.defra.cloud/v2/messages.atom</id>
     <title>Flood warnings for England</title>
-    <updated>2026-12-27T20:36:07.126Z</updated>
+    <updated>2026-12-28T18:55:50.539Z</updated>
     <generator>Environment Agency CAP XML flood warnings</generator>
     <author>
         <name>Environment Agency</name>
@@ -13,171 +13,117 @@
     <subtitle>Flood warnings for England</subtitle>
     <rights>Copyright, Environment Agency. Licensed under Creative Commons BY 4.0</rights>
     <entry>
-        <title type="html"><![CDATA[063WAT23West]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138393</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138393"/>
-        <updated>2026-12-27T18:21:18.000Z</updated>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[063WAT23Central]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138389</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138389"/>
-        <updated>2026-12-27T18:16:35.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[064WAT1MedEst]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138345</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138345"/>
-        <updated>2026-12-27T16:48:26.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[064WAT1ThamesEst]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138357</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138357"/>
-        <updated>2026-12-27T16:47:48.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[064WAC1ShepSwale]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138335</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138335"/>
-        <updated>2026-12-27T16:46:26.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[064WAC1WhitMar]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138341</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138341"/>
-        <updated>2026-12-27T16:45:01.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138539</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138539"/>
+        <updated>2026-12-28T18:19:32.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[051WACDV5B3a]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138366</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138366"/>
-        <updated>2026-12-27T16:41:49.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138533</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138533"/>
+        <updated>2026-12-28T16:53:38.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[051WACDV4D]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138358</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138358"/>
-        <updated>2026-12-27T16:38:09.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138527</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138527"/>
+        <updated>2026-12-28T16:50:57.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[064WAT1MedEst]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138489</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138489"/>
+        <updated>2026-12-28T16:47:24.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[051WACDV4C]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138350</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138350"/>
-        <updated>2026-12-27T16:35:41.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138505</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138505"/>
+        <updated>2026-12-28T16:47:17.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[064WAT1ThamesEst]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138491</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138491"/>
+        <updated>2026-12-28T16:47:03.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[064WAC1ShepSwale]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138485</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138485"/>
+        <updated>2026-12-28T16:46:37.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[064WAC1WhitMar]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138487</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138487"/>
+        <updated>2026-12-28T16:46:07.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[054WACDV4B]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138342</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138342"/>
-        <updated>2026-12-27T16:32:13.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138499</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138499"/>
+        <updated>2026-12-28T16:44:35.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[054WACDV4A]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138333</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138333"/>
-        <updated>2026-12-27T16:26:04.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[054FWCDV4A1]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138327</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138327"/>
-        <updated>2026-12-27T16:20:03.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138493</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138493"/>
+        <updated>2026-12-28T16:40:46.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[054WACDV3C]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138320</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138320"/>
-        <updated>2026-12-27T16:10:56.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138477</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138477"/>
+        <updated>2026-12-28T16:33:14.000Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[112WAFTMBA]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138313</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138313"/>
-        <updated>2026-12-27T10:47:24.000Z</updated>
+        <title type="html"><![CDATA[052WATCSTHUN]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138471</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138471"/>
+        <updated>2026-12-28T10:59:21.000Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[112WAFTUBA]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138307</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138307"/>
-        <updated>2026-12-27T10:44:55.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013WATDEE]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138239</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138239"/>
-        <updated>2026-12-27T09:22:52.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013FWTTME12]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138244</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138244"/>
-        <updated>2026-12-27T09:22:34.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013WATMEW]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138249</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138249"/>
-        <updated>2026-12-27T09:22:18.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013WACHIH]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138253</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138253"/>
-        <updated>2026-12-27T09:21:57.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013WACNBH]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138256</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138256"/>
-        <updated>2026-12-27T09:21:39.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013WATMEWLW]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138257</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138257"/>
-        <updated>2026-12-27T09:21:08.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[013FWTTCH3]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138259</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138259"/>
-        <updated>2026-12-27T09:19:30.000Z</updated>
+        <title type="html"><![CDATA[063WAT23West]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138457</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138457"/>
+        <updated>2026-12-28T09:40:35.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[011WAFBR]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138260</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138260"/>
-        <updated>2026-12-27T09:19:12.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[011FWFNC6KC]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138245</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138245"/>
-        <updated>2026-12-27T09:13:01.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138421</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138421"/>
+        <updated>2026-12-28T09:33:59.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[011WAFDW]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138238</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138238"/>
-        <updated>2026-12-27T09:07:28.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138428</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138428"/>
+        <updated>2026-12-28T09:33:50.000Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[011WAFCD]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138231</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138231"/>
-        <updated>2026-12-27T08:59:42.000Z</updated>
+        <title type="html"><![CDATA[011FWFNC6KC]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138430</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138430"/>
+        <updated>2026-12-28T09:33:26.000Z</updated>
     </entry>
     <entry>
-        <title type="html"><![CDATA[011WAFWE]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138225</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138225"/>
-        <updated>2026-12-27T08:56:33.000Z</updated>
+        <title type="html"><![CDATA[054WATBT3]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138407</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138407"/>
+        <updated>2026-12-28T08:27:53.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[054WATBT2]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138401</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138401"/>
+        <updated>2026-12-28T08:20:30.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[054WATBT1]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138221</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138221"/>
-        <updated>2026-12-27T08:49:39.000Z</updated>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138397</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138397"/>
+        <updated>2026-12-28T08:10:25.000Z</updated>
     </entry>
 </feed>
