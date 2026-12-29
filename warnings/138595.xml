@@ -1,0 +1,76 @@
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>2.49.0.1.826.1.20261229180754.138595</identifier>
+  <sender>www.gov.uk/environment-agency</sender>
+  <sent>2026-12-29T18:07:54+00:00</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <source>Flood warning service</source>
+  <scope>Public</scope>
+  <code>MCP:v2.0</code>
+  <info>
+    <language>en-GB</language>
+    <category>Met</category>
+    <event>Flood Warning: Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston</event>
+    <responseType>Monitor</responseType>
+    <urgency>Immediate</urgency>
+    <severity>Severe</severity>
+    <certainty>Likely</certainty>
+    <onset>2026-12-29T18:07:54+00:00</onset>
+    <expires>2026-12-31T18:07:54+00:00</expires>
+    <senderName>Environment Agency</senderName>
+    <headline>Flooding is expected: Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston</headline>
+    <description><![CDATA[High river levels are expected to cause flooding today. 
+
+Flooding is expected on Tuesday 29 December . 
+
+Locations most affected will be low lying areas and property close to Dragley and Lund Becks at Rydal Road, Watery Lane, Fitz Bridge, Morecambe Road, Rope Walk and parts of South Ulverston at Low Mill Bridge, South View Farm and Outcast. 
+
+We are closely monitoring the situation . 
+
+Activate any flood protection products you may have.   
+
+This message will be updated by 10:00AM on Wednesday 30 December or as the situation changes.]]></description>
+    <instruction><![CDATA[Act now 
+ 
+You should: 
+- go to Check for flooding for a map of the area and to monitor up-to-date local flood information – https://check-for-flooding.service.gov.uk/target-area/011FWFNC31C  
+- act on your personal flood plan if you have one - https://www.gov.uk/government/publications/personal-flood-plan 
+- follow the guidance in 'What to do before or during a flood' - https://www.gov.uk/help-during-flood  
+ 
+You can also read more about what flood warnings are – https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do#flood-warning 
+ 
+Stay up to date 
+ 
+To get the latest flood information, you can: 
+- go to Check for flooding 
+- monitor local weather, news and travel updates 
+- call Floodline on 0345 988 1188, using quickdial code 302025]]></instruction>
+    <web>https://check-for-flooding.service.gov.uk</web>
+    <contact>0345 988 1188</contact>
+    <parameter>
+      <valueName>awareness_level</valueName>
+      <value>3; orange; Severe</value>
+    </parameter>
+    <parameter>
+      <valueName>awareness_type</valueName>
+      <value>12; Flooding</value>
+    </parameter>
+    <parameter>
+      <valueName>impacts</valueName>
+      <value>Flooding is expected - act now</value>
+    </parameter>
+    <parameter>
+      <valueName>use_polygon_over_geocode</valueName>
+      <value>true</value>
+    </parameter>
+    <parameter>
+      <valueName>uk_ea_ta_code</valueName>
+      <value>011FWFNC31C</value>
+    </parameter>
+    <area>
+      <areaDesc><![CDATA[Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston]]></areaDesc>
+      <polygon>54.19095,-3.07271 54.1903,-3.07322 54.19017,-3.07267 54.18979,-3.07288 54.18946,-3.07393 54.18919,-3.07446 54.18901,-3.07465 54.18879,-3.07511 54.18881,-3.07538 54.18894,-3.0764 54.18887,-3.07649 54.18843,-3.07667 54.18823,-3.07686 54.18852,-3.07798 54.1891,-3.07934 54.18936,-3.0801 54.18964,-3.07975 54.19017,-3.07952 54.19079,-3.07894 54.19064,-3.07814 54.19044,-3.07734 54.18981,-3.0755 54.18978,-3.07511 54.18982,-3.07487 54.18995,-3.07452 54.19013,-3.07433 54.19047,-3.07438 54.19044,-3.07416 54.19047,-3.0739 54.19066,-3.07387 54.19084,-3.07367 54.1911,-3.07311 54.19107,-3.07293 54.19095,-3.07271</polygon>
+      <polygon>54.19173,-3.08304 54.19138,-3.08263 54.19094,-3.08234 54.19075,-3.08231 54.19048,-3.08349 54.1902,-3.08422 54.18998,-3.0851 54.18981,-3.08594 54.1898,-3.08654 54.18976,-3.08675 54.18969,-3.08704 54.18947,-3.08754 54.1894,-3.08778 54.18944,-3.08838 54.1897,-3.08832 54.18996,-3.08811 54.18991,-3.08785 54.19007,-3.08766 54.19014,-3.08762 54.19039,-3.08758 54.19041,-3.08718 54.19051,-3.08672 54.19078,-3.08588 54.19073,-3.08526 54.19086,-3.08507 54.1909,-3.08489 54.19103,-3.08467 54.19096,-3.08457 54.1912,-3.08436 54.19132,-3.08434 54.19152,-3.08417 54.1914,-3.08373 54.19162,-3.08331 54.19173,-3.08304</polygon>
+    </area>
+  </info>
+</alert>

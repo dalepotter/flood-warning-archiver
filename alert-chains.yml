@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 988
-chain_count: 265
+message_count: 990
+chain_count: 267
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3641,3 +3641,25 @@ chains:
     messages:
       - {id: 138477, type: Alert, sent: 2026-12-28T16:33:14+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 138551, type: Cancel, sent: 2026-12-29T08:35:04+00:00, elapsed: 0d 16h, elapsed_hours: 16, level: possible}
+  - location: "Rivers Duddon, Crake and Mill Beck"
+    alert_id: 138589
+    alert_sent: 2026-12-29T17:35:13+00:00
+    status: open
+    latest_id: 138589
+    latest_sent: 2026-12-29T17:35:13+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138589, type: Alert, sent: 2026-12-29T17:35:13+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+  - location: "Dragley Beck at Ulverston from Dragley Beck Bridge on Well Lane downstream to South Ulverston"
+    alert_id: 138595
+    alert_sent: 2026-12-29T18:07:54+00:00
+    status: open
+    latest_id: 138595
+    latest_sent: 2026-12-29T18:07:54+00:00
+    duration: 0d 0h
+    duration_hours: 0
+    issues: [no_cancel]
+    messages:
+      - {id: 138595, type: Alert, sent: 2026-12-29T18:07:54+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
