@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 981
+message_count: 988
 chain_count: 265
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -3172,24 +3172,25 @@ chains:
     alert_id: 137837
     alert_sent: 2026-12-25T09:55:06+00:00
     status: open
-    latest_id: 138397
-    latest_sent: 2026-12-28T08:10:25+00:00
-    duration: 2d 22h
-    duration_hours: 70
+    latest_id: 138569
+    latest_sent: 2026-12-29T08:49:43+00:00
+    duration: 3d 23h
+    duration_hours: 95
     issues: [no_cancel]
     messages:
       - {id: 137837, type: Alert, sent: 2026-12-25T09:55:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 137894, type: Update, sent: 2026-12-26T07:59:13+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
       - {id: 138221, type: Update, sent: 2026-12-27T08:49:39+00:00, elapsed: 1d 23h, elapsed_hours: 47, level: possible}
       - {id: 138397, type: Update, sent: 2026-12-28T08:10:25+00:00, elapsed: 2d 22h, elapsed_hours: 70, level: possible}
+      - {id: 138569, type: Update, sent: 2026-12-29T08:49:43+00:00, elapsed: 3d 23h, elapsed_hours: 95, level: possible}
   - location: "Upper River Derwent, Stonethwaite Beck and Derwent Water"
     alert_id: 137853
     alert_sent: 2026-12-25T12:27:44+00:00
     status: open
-    latest_id: 138428
-    latest_sent: 2026-12-28T09:33:50+00:00
-    duration: 2d 21h
-    duration_hours: 69
+    latest_id: 138570
+    latest_sent: 2026-12-29T08:52:04+00:00
+    duration: 3d 20h
+    duration_hours: 92
     issues: [no_cancel]
     messages:
       - {id: 137853, type: Alert, sent: 2026-12-25T12:27:44+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
@@ -3197,6 +3198,7 @@ chains:
       - {id: 138000, type: Update, sent: 2026-12-26T10:31:14+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
       - {id: 138238, type: Update, sent: 2026-12-27T09:07:28+00:00, elapsed: 1d 21h, elapsed_hours: 45, level: possible}
       - {id: 138428, type: Update, sent: 2026-12-28T09:33:50+00:00, elapsed: 2d 21h, elapsed_hours: 69, level: possible}
+      - {id: 138570, type: Update, sent: 2026-12-29T08:52:04+00:00, elapsed: 3d 20h, elapsed_hours: 92, level: possible}
   - location: "Tidal River Avon at Bristol, Pill and Shirehampton"
     alert_id: 137859
     alert_sent: 2026-12-25T14:49:00+00:00
@@ -3212,16 +3214,17 @@ chains:
   - location: "Keswick Campsite"
     alert_id: 137892
     alert_sent: 2026-12-26T08:32:35+00:00
-    status: open
-    latest_id: 138430
-    latest_sent: 2026-12-28T09:33:26+00:00
-    duration: 2d 1h
-    duration_hours: 49
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138577
+    latest_sent: 2026-12-29T09:14:54+00:00
+    duration: 3d 1h
+    duration_hours: 73
+    issues: [level_change]
     messages:
       - {id: 137892, type: Alert, sent: 2026-12-26T08:32:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
       - {id: 138245, type: Update, sent: 2026-12-27T09:13:01+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: expected}
       - {id: 138430, type: Update, sent: 2026-12-28T09:33:26+00:00, elapsed: 2d 1h, elapsed_hours: 49, level: expected}
+      - {id: 138577, type: Cancel, sent: 2026-12-29T09:14:54+00:00, elapsed: 3d 1h, elapsed_hours: 73, level: possible}
   - location: "Coast at Barrow in Furness"
     alert_id: 137898
     alert_sent: 2026-12-26T08:29:06+00:00
@@ -3237,16 +3240,17 @@ chains:
   - location: "Rivers Brathay, Rothay and Winster"
     alert_id: 137916
     alert_sent: 2026-12-26T09:11:10+00:00
-    status: open
-    latest_id: 138421
-    latest_sent: 2026-12-28T09:33:59+00:00
-    duration: 2d 0h
-    duration_hours: 48
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138579
+    latest_sent: 2026-12-29T09:14:37+00:00
+    duration: 3d 0h
+    duration_hours: 72
+    issues: []
     messages:
       - {id: 137916, type: Alert, sent: 2026-12-26T09:11:10+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 138260, type: Update, sent: 2026-12-27T09:19:12+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
       - {id: 138421, type: Update, sent: 2026-12-28T09:33:59+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
+      - {id: 138579, type: Cancel, sent: 2026-12-29T09:14:37+00:00, elapsed: 3d 0h, elapsed_hours: 72, level: possible}
   - location: "Wyre estuary from Fleetwood and Knott End to Little Eccleston"
     alert_id: 137942
     alert_sent: 2026-12-26T09:47:27+00:00
@@ -3593,25 +3597,27 @@ chains:
   - location: "The tidal River Yare from Thorpe St Andrew to Breydon Water"
     alert_id: 138401
     alert_sent: 2026-12-28T08:20:30+00:00
-    status: open
-    latest_id: 138401
-    latest_sent: 2026-12-28T08:20:30+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138557
+    latest_sent: 2026-12-29T08:40:03+00:00
+    duration: 1d 0h
+    duration_hours: 24
+    issues: []
     messages:
       - {id: 138401, type: Alert, sent: 2026-12-28T08:20:30+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138557, type: Cancel, sent: 2026-12-29T08:40:03+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "The tidal River Waveney from Ellingham to Breydon Water"
     alert_id: 138407
     alert_sent: 2026-12-28T08:27:53+00:00
-    status: open
-    latest_id: 138407
-    latest_sent: 2026-12-28T08:27:53+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138563
+    latest_sent: 2026-12-29T08:44:25+00:00
+    duration: 1d 0h
+    duration_hours: 24
+    issues: []
     messages:
       - {id: 138407, type: Alert, sent: 2026-12-28T08:27:53+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138563, type: Cancel, sent: 2026-12-29T08:44:25+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
   - location: "Hunstanton coast in Norfolk"
     alert_id: 138471
     alert_sent: 2026-12-28T10:59:21+00:00
@@ -3626,11 +3632,12 @@ chains:
   - location: "The Suffolk coast at Southwold"
     alert_id: 138477
     alert_sent: 2026-12-28T16:33:14+00:00
-    status: open
-    latest_id: 138477
-    latest_sent: 2026-12-28T16:33:14+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 138551
+    latest_sent: 2026-12-29T08:35:04+00:00
+    duration: 0d 16h
+    duration_hours: 16
+    issues: []
     messages:
       - {id: 138477, type: Alert, sent: 2026-12-28T16:33:14+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138551, type: Cancel, sent: 2026-12-29T08:35:04+00:00, elapsed: 0d 16h, elapsed_hours: 16, level: possible}
