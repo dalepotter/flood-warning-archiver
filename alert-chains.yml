@@ -1,7 +1,7 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 990
-chain_count: 267
+message_count: 998
+chain_count: 271
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
     alert_id: 132629
@@ -3663,3 +3663,51 @@ chains:
     issues: [no_cancel]
     messages:
       - {id: 138595, type: Alert, sent: 2026-12-29T18:07:54+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: expected}
+  - location: "Upper River Ure"
+    alert_id: 138601
+    alert_sent: 2026-12-29T19:24:51+00:00
+    status: open
+    latest_id: 138627
+    latest_sent: 2026-12-29T22:36:35+00:00
+    duration: 0d 3h
+    duration_hours: 3
+    issues: [no_cancel]
+    messages:
+      - {id: 138601, type: Alert, sent: 2026-12-29T19:24:51+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138627, type: Update, sent: 2026-12-29T22:36:35+00:00, elapsed: 0d 3h, elapsed_hours: 3, level: possible}
+  - location: "Upper River Wharfe"
+    alert_id: 138607
+    alert_sent: 2026-12-29T19:27:50+00:00
+    status: open
+    latest_id: 138631
+    latest_sent: 2026-12-29T22:40:39+00:00
+    duration: 0d 3h
+    duration_hours: 3
+    issues: [no_cancel]
+    messages:
+      - {id: 138607, type: Alert, sent: 2026-12-29T19:27:50+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138631, type: Update, sent: 2026-12-29T22:40:39+00:00, elapsed: 0d 3h, elapsed_hours: 3, level: possible}
+  - location: "Lower River Wharfe"
+    alert_id: 138613
+    alert_sent: 2026-12-29T19:31:43+00:00
+    status: open
+    latest_id: 138633
+    latest_sent: 2026-12-29T22:40:01+00:00
+    duration: 0d 3h
+    duration_hours: 3
+    issues: [no_cancel]
+    messages:
+      - {id: 138613, type: Alert, sent: 2026-12-29T19:31:43+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138633, type: Update, sent: 2026-12-29T22:40:01+00:00, elapsed: 0d 3h, elapsed_hours: 3, level: possible}
+  - location: "River Seven catchment"
+    alert_id: 138619
+    alert_sent: 2026-12-29T19:44:08+00:00
+    status: open
+    latest_id: 138639
+    latest_sent: 2026-12-29T22:41:42+00:00
+    duration: 0d 3h
+    duration_hours: 3
+    issues: [no_cancel]
+    messages:
+      - {id: 138619, type: Alert, sent: 2026-12-29T19:44:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 138639, type: Update, sent: 2026-12-29T22:41:42+00:00, elapsed: 0d 3h, elapsed_hours: 3, level: possible}

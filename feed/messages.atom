@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://cap-xml.prd.defra.cloud/v2/messages.atom</id>
     <title>Flood warnings for England</title>
-    <updated>2026-12-29T18:45:14.153Z</updated>
+    <updated>2026-12-30T00:28:52.327Z</updated>
     <generator>Environment Agency CAP XML flood warnings</generator>
     <author>
         <name>Environment Agency</name>
@@ -12,6 +12,30 @@
     <link rel="alternate" href="https://cap-xml.prd.defra.cloud/v2/messages.atom"/>
     <subtitle>Flood warnings for England</subtitle>
     <rights>Copyright, Environment Agency. Licensed under Creative Commons BY 4.0</rights>
+    <entry>
+        <title type="html"><![CDATA[122WAF980]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138639</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138639"/>
+        <updated>2026-12-29T22:41:42.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[122WAF942]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138631</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138631"/>
+        <updated>2026-12-29T22:40:39.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[122WAF943]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138633</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138633"/>
+        <updated>2026-12-29T22:40:01.000Z</updated>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[122WAF939]]></title>
+        <id>https://cap-xml.prd.defra.cloud/v2/message/138627</id>
+        <link href="https://cap-xml.prd.defra.cloud/v2/message/138627"/>
+        <updated>2026-12-29T22:36:35.000Z</updated>
+    </entry>
     <entry>
         <title type="html"><![CDATA[011FWFNC31C]]></title>
         <id>https://cap-xml.prd.defra.cloud/v2/message/138595</id>
@@ -65,12 +89,6 @@
         <id>https://cap-xml.prd.defra.cloud/v2/message/138551</id>
         <link href="https://cap-xml.prd.defra.cloud/v2/message/138551"/>
         <updated>2026-12-29T08:35:04.000Z</updated>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[063WAT23West]]></title>
-        <id>https://cap-xml.prd.defra.cloud/v2/message/138545</id>
-        <link href="https://cap-xml.prd.defra.cloud/v2/message/138545"/>
-        <updated>2026-12-28T19:48:26.000Z</updated>
     </entry>
     <entry>
         <title type="html"><![CDATA[052WATCSTHUN]]></title>
