@@ -1,6 +1,6 @@
 # Generated from alerts.csv; chains and messages in alerts.csv order (ascending message ID).
 source: alerts.csv
-message_count: 1079
+message_count: 1087
 chain_count: 301
 chains:
   - location: "The tidal Rivers Bure, Ant and Thurne"
@@ -3873,16 +3873,17 @@ chains:
     alert_id: 138793
     alert_sent: 2026-12-31T17:16:40+00:00
     status: open
-    latest_id: 139076
-    latest_sent: 2027-01-02T09:37:25+00:00
-    duration: 1d 16h
-    duration_hours: 40
+    latest_id: 139168
+    latest_sent: 2027-01-02T17:37:12+00:00
+    duration: 2d 0h
+    duration_hours: 48
     issues: [no_cancel]
     messages:
       - {id: 138793, type: Alert, sent: 2026-12-31T17:16:40+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 138899, type: Update, sent: 2027-01-01T11:59:01+00:00, elapsed: 0d 19h, elapsed_hours: 19, level: possible}
       - {id: 138964, type: Update, sent: 2027-01-01T16:59:54+00:00, elapsed: 1d 0h, elapsed_hours: 24, level: possible}
       - {id: 139076, type: Update, sent: 2027-01-02T09:37:25+00:00, elapsed: 1d 16h, elapsed_hours: 40, level: possible}
+      - {id: 139168, type: Update, sent: 2027-01-02T17:37:12+00:00, elapsed: 2d 0h, elapsed_hours: 48, level: possible}
   - location: "River Uck"
     alert_id: 138795
     alert_sent: 2026-12-31T17:21:28+00:00
@@ -3950,40 +3951,43 @@ chains:
     alert_id: 138847
     alert_sent: 2027-01-01T09:05:28+00:00
     status: open
-    latest_id: 139082
-    latest_sent: 2027-01-02T09:39:55+00:00
-    duration: 1d 1h
-    duration_hours: 25
+    latest_id: 139172
+    latest_sent: 2027-01-02T17:38:37+00:00
+    duration: 1d 9h
+    duration_hours: 33
     issues: [no_cancel]
     messages:
       - {id: 138847, type: Alert, sent: 2027-01-01T09:05:28+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 138968, type: Update, sent: 2027-01-01T17:01:28+00:00, elapsed: 0d 8h, elapsed_hours: 8, level: possible}
       - {id: 139082, type: Update, sent: 2027-01-02T09:39:55+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: possible}
+      - {id: 139172, type: Update, sent: 2027-01-02T17:38:37+00:00, elapsed: 1d 9h, elapsed_hours: 33, level: possible}
   - location: "Upper River Stour"
     alert_id: 138881
     alert_sent: 2027-01-01T13:40:02+00:00
     status: open
-    latest_id: 139028
-    latest_sent: 2027-01-02T07:41:02+00:00
-    duration: 0d 18h
-    duration_hours: 18
+    latest_id: 139142
+    latest_sent: 2027-01-02T17:16:07+00:00
+    duration: 1d 4h
+    duration_hours: 28
     issues: [no_cancel]
     messages:
       - {id: 138881, type: Alert, sent: 2027-01-01T13:40:02+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 139028, type: Update, sent: 2027-01-02T07:41:02+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
+      - {id: 139142, type: Update, sent: 2027-01-02T17:16:07+00:00, elapsed: 1d 4h, elapsed_hours: 28, level: possible}
   - location: "Cranleigh Waters"
     alert_id: 138906
     alert_sent: 2027-01-01T12:21:06+00:00
-    status: open
-    latest_id: 139134
-    latest_sent: 2027-01-02T09:57:41+00:00
-    duration: 0d 22h
-    duration_hours: 22
-    issues: [no_cancel]
+    status: closed
+    latest_id: 139152
+    latest_sent: 2027-01-02T17:32:29+00:00
+    duration: 1d 5h
+    duration_hours: 29
+    issues: []
     messages:
       - {id: 138906, type: Alert, sent: 2027-01-01T12:21:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 138914, type: Update, sent: 2027-01-01T12:38:08+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 139134, type: Update, sent: 2027-01-02T09:57:41+00:00, elapsed: 0d 22h, elapsed_hours: 22, level: possible}
+      - {id: 139152, type: Cancel, sent: 2027-01-02T17:32:29+00:00, elapsed: 1d 5h, elapsed_hours: 29, level: possible}
   - location: "River Darent from Westerham to Dartford"
     alert_id: 138908
     alert_sent: 2027-01-01T12:42:08+00:00
@@ -4001,26 +4005,28 @@ chains:
     alert_id: 138940
     alert_sent: 2027-01-01T16:05:35+00:00
     status: open
-    latest_id: 139032
-    latest_sent: 2027-01-02T07:46:17+00:00
-    duration: 0d 16h
-    duration_hours: 16
+    latest_id: 139140
+    latest_sent: 2027-01-02T17:14:43+00:00
+    duration: 1d 1h
+    duration_hours: 25
     issues: [no_cancel]
     messages:
       - {id: 138940, type: Alert, sent: 2027-01-01T16:05:35+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 139032, type: Update, sent: 2027-01-02T07:46:17+00:00, elapsed: 0d 16h, elapsed_hours: 16, level: possible}
+      - {id: 139140, type: Update, sent: 2027-01-02T17:14:43+00:00, elapsed: 1d 1h, elapsed_hours: 25, level: possible}
   - location: "Chertsey Bourne"
     alert_id: 138942
     alert_sent: 2027-01-01T15:43:44+00:00
     status: open
-    latest_id: 139102
-    latest_sent: 2027-01-02T09:55:15+00:00
-    duration: 0d 18h
-    duration_hours: 18
+    latest_id: 139160
+    latest_sent: 2027-01-02T17:34:31+00:00
+    duration: 1d 2h
+    duration_hours: 26
     issues: [no_cancel]
     messages:
       - {id: 138942, type: Alert, sent: 2027-01-01T15:43:44+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 139102, type: Update, sent: 2027-01-02T09:55:15+00:00, elapsed: 0d 18h, elapsed_hours: 18, level: possible}
+      - {id: 139160, type: Update, sent: 2027-01-02T17:34:31+00:00, elapsed: 1d 2h, elapsed_hours: 26, level: possible}
   - location: "Upper River Mole, Ifield Brook, Gatwick Stream and Burstow Stream"
     alert_id: 138952
     alert_sent: 2027-01-01T16:37:32+00:00
@@ -4036,14 +4042,15 @@ chains:
   - location: "River Beult from Pluckley and Bethersden to Stilebridge"
     alert_id: 138956
     alert_sent: 2027-01-02T07:20:06+00:00
-    status: open
-    latest_id: 138956
-    latest_sent: 2027-01-02T07:20:06+00:00
-    duration: 0d 0h
-    duration_hours: 0
-    issues: [no_cancel]
+    status: closed
+    latest_id: 139138
+    latest_sent: 2027-01-02T17:11:06+00:00
+    duration: 0d 10h
+    duration_hours: 10
+    issues: []
     messages:
       - {id: 138956, type: Alert, sent: 2027-01-02T07:20:06+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
+      - {id: 139138, type: Cancel, sent: 2027-01-02T17:11:06+00:00, elapsed: 0d 10h, elapsed_hours: 10, level: possible}
   - location: "Redhill Brook at Redhill and Salfords Stream at Salfords"
     alert_id: 138972
     alert_sent: 2027-01-01T17:28:03+00:00
@@ -4059,15 +4066,16 @@ chains:
   - location: "Tributaries on the Upper River Thames above Cricklade"
     alert_id: 138998
     alert_sent: 2027-01-01T18:15:55+00:00
-    status: open
-    latest_id: 139036
-    latest_sent: 2027-01-02T08:15:22+00:00
-    duration: 0d 14h
-    duration_hours: 14
-    issues: [no_cancel]
+    status: closed
+    latest_id: 139153
+    latest_sent: 2027-01-02T17:33:56+00:00
+    duration: 0d 23h
+    duration_hours: 23
+    issues: []
     messages:
       - {id: 138998, type: Alert, sent: 2027-01-01T18:15:55+00:00, elapsed: 0d 0h, elapsed_hours: 0, level: possible}
       - {id: 139036, type: Update, sent: 2027-01-02T08:15:22+00:00, elapsed: 0d 14h, elapsed_hours: 14, level: possible}
+      - {id: 139153, type: Cancel, sent: 2027-01-02T17:33:56+00:00, elapsed: 0d 23h, elapsed_hours: 23, level: possible}
   - location: "River Cole, Dorcan Brook and South Marston Brook"
     alert_id: 139005
     alert_sent: 2027-01-01T18:32:07+00:00
